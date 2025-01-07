@@ -15,14 +15,16 @@ To-Do:
 
 3. Start my course journal in my repo wiki.
 
-    🚧  the journal has been started and can be found here: (Katarina Vucic wiki)[https://github.com/bcb420-2025/Katarina_Vucic/wik]
+    ✅  the journal has been started and can be found here: (Katarina Vucic wiki)[https://github.com/bcb420-2025/Katarina_Vucic/wik]
 
-4. Add links to your wiki and repo to the main [Student Wiki pageLinks to an external site.](https://github.com/bcb420-2025/Student-Wiki/wiki)
+4. Add links to your wiki and repo to the main [Student Wiki page](https://github.com/bcb420-2025/Student-Wiki/wiki)
 
-    🚧 
+    📝  had trouble finding the page, look at the tabs on the side to find the correct page!
+    ✅  done, can be found under the [BCB420--2025-Student-Wiki](https://github.com/bcb420-2025/Student-wiki/wiki/BCB420--2025-Student-Wiki) tab.
 
-5. Download and install [dockerLinks to an external site.](https://www.docker.com/products/docker-desktop)
+5. Download and install [docker](https://www.docker.com/products/docker-desktop)
 
+    📝  I already have docker installed, maybe I can use the original docker I have?
     🚧  
 
 6. Create a new image and container from the bcb420 Dockerfile - see - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
