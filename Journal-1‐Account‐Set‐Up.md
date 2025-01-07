@@ -7,15 +7,15 @@ To-Do:
 
 1. Get access to the github repository.
 
-    ✅  the main repository can be accessed here: (bcb420-2025)[https://github.com/bcb420-2025].
+    ✅  the main repository can be accessed here: [bcb420-2025](https://github.com/bcb420-2025).
 
-2. Set up Wiki Page in the (Katarina Vucic)[https://github.com/bcb420-2025/Katarina_Vucic] repo.
+2. Set up Wiki Page in the [Katarina Vucic](https://github.com/bcb420-2025/Katarina_Vucic) repo.
 
-    ✅  the wiki can be found here: (Katarina Vucic wiki)[https://github.com/bcb420-2025/Katarina_Vucic/wik]
+    ✅  the wiki can be found here: [Katarina Vucic wiki](https://github.com/bcb420-2025/Katarina_Vucic/wik)
 
 3. Start my course journal in my repo wiki.
 
-    ✅  the journal has been started and can be found here: (Katarina Vucic wiki)[https://github.com/bcb420-2025/Katarina_Vucic/wik]
+    ✅  the journal has been started and can be found here: [Katarina Vucic wiki](https://github.com/bcb420-2025/Katarina_Vucic/wik)
 
 4. Add links to your wiki and repo to the main [Student Wiki page](https://github.com/bcb420-2025/Student-Wiki/wiki)
 
