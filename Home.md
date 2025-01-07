@@ -1,1 +1,7 @@
-Welcome to Katarina Vucic's wiki!
+## Meet the Author! 👩‍🔬 
+
+Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate student at the University of Toronto, specializing in Bioinformatics and Computational Biology with a major in Computer Science. This repository houses all code associated with the Winter 2025 session of BCB420: Computational Systems Biology hosted at the University of Toronto.
+
+## Katarina's Journal 📔 
+
+* [Journal 1‐Account‐Set‐Up](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-1%E2%80%90Account%E2%80%90Set%E2%80%90Up)
