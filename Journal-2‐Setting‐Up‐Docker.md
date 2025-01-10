@@ -45,3 +45,6 @@ docker run -e PASSWORD=changeit --rm \
 ```
 
 ⚠️ My Docker Desktop is refusing to open for some reason, will need to restart my computer to see if that solves the issue.
+🛠️ : I am getting an error that Docker is damaged and can't be opened. Upon further investigation, I found that this is a bug with the newest version of docker when looking at [installation options](https://docs.docker.com/desktop/setup/install/mac-install/), bringing me to this [GitHub issue](https://github.com/docker/for-mac/issues/7527) containing a [patch release version](https://docs.docker.com/desktop/cert-revoke-solution/#upgrade-to-docker-desktop-version-4372-recommended). 
+
+The volume is now up and running! 
