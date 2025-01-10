@@ -5,3 +5,4 @@ Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate studen
 ## Katarina's Journal 📔 
 
 * [Journal 1‐Account‐Set‐Up](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-1%E2%80%90Account%E2%80%90Set%E2%80%90Up)
+* [Journal 2‐Setting‐Up‐Docker](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-2%E2%80%90Setting%E2%80%90Up%E2%80%90Docker)
