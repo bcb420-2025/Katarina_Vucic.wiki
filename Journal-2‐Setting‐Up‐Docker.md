@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 10, 2024 \
 Estimated Time: 1 hour \
-Time Taken: _ hour \
-Amount of Time Taken: 9:40AM - 11:00AM, ____ - ____
+Time Taken: 2.5 hours \
+Amount of Time Taken: 9:40 - 11:00, 12:30 - 13:00, 15:00-16:00
 
 ----
 
@@ -20,9 +20,9 @@ The section on Docker can be found [here](https://bcb420-2025.github.io/R_basics
 **Image**: Blueprint for a container, built from a Dockerfile. \
 **Volume**: Persistent data storage outside the container. 
 
-The following command: \
-* Maps /Users/risserlin/bcb420_code (host) to /home/rstudio/projects (container). \
-* Files saved in /home/rstudio/projects persist on the host system. \
+The following command: 
+* Maps /Users/risserlin/bcb420_code (host) to /home/rstudio/projects (container). 
+* Files saved in /home/rstudio/projects persist on the host system. 
 
 ```
 docker run -e PASSWORD=changeit --rm \
@@ -59,4 +59,42 @@ I used the Docker Docs documentation for [writing Docker files](https://docs.doc
 2. `docker image ls`: list docker images
 3. `docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 docker-test`: run docker-test image.
 
+## Sample R File in Docker
 
+Created a matrix with 5 rows and 10 columns filled with random whole numbers, then named the columns cond1 to cond5 and ctrl1 to ctrl5, and named the rows gene1 to gene5, and finally calculated the fold change (how many times bigger or smaller each gene's value is in the cond group compared to the ctrl group).
+
+⚠️ I tried using DeSeq for the fold change, but got the following error:
+```
+estimating size factors
+estimating dispersions
+Error in checkForExperimentalReplicates(object, modelMatrix) : 
+
+  The design matrix has the same number of samples and coefficients to fit,
+  so estimation of dispersion is not possible. Treating samples
+  as replicates was deprecated in v1.20 and no longer supported since v1.22.
+```
+
+code:
+```
+# attempt with DESeq
+condition <- factor(treatments)
+# create a DESeq object to run DESeq with
+ddsSE <- DESeqDataSetFromMatrix(countData = data,
+                                colData = data.frame(condition),
+                                design = ~ condition)
+print(ddsSE)
+# this produced the error
+dds <- DESeq(ddsSE)
+
+```
+
+⚒️  Since the instructions did not require a specific package to be used and was explicit about the size of the matrix (5x10 - the source of the error), I just generated the fold change mathematically by dividing the average of the first five columns (condition group) by the average of the last five columns (control group) for each row in the data matrix.
+
+The Docker and R files can be found in the [week1-docker](https://github.com/bcb420-2025/Katarina_Vucic/tree/main/week1-docker) folder. 
+
+----
+
+## Lessons 💡 
+
+1. Start early! I figured this wouldn't take me too long because I have some experience with Docker and R, but I did not anticipate the Docker issues which took up a lot of time. I also had a hard time building the Docker image so that was something I took my time learning.
+2. Link sources for yourself later! That came in handy when I started back up on the Docker building. And just now when I needed to look up the markdown for the lightbulb emoji 💡  [here](https://gist.github.com/rxaviers/7360908).
