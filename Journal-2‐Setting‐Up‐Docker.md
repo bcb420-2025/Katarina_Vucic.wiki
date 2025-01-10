@@ -51,6 +51,12 @@ The volume is now up and running!
 
 <img width="743" alt="Screenshot 2025-01-10 at 10 47 14 AM" src="https://github.com/user-attachments/assets/7d70facb-d4fc-412f-95b4-34045c8832ff" />
 
-## Writing DockerFiles
+## Writing Docker Files
 
-I used the Docker Docs [documentation for writing Docker files](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/).
+I used the Docker Docs documentation for [writing Docker files](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/) and [building, tagging, and publishing an image](https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/) to guide the creation of my dockerfile.
+
+1. `docker build -t docker-test .`: build docker file with name docker-test.
+2. `docker image ls`: list docker images
+3. `docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 docker-test`: run docker-test image.
+
+
