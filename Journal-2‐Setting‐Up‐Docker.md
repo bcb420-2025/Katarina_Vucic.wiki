@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: January 10, 2024 \
 Estimated Time: 1 hour \
 Time Taken: _ hour \
-Amount of Time Taken: 9:40AM -  
+Amount of Time Taken: 9:40AM - 11:00AM, ____ - ____
 
 ----
 
@@ -50,3 +50,7 @@ docker run -e PASSWORD=changeit --rm \
 The volume is now up and running! 
 
 <img width="743" alt="Screenshot 2025-01-10 at 10 47 14 AM" src="https://github.com/user-attachments/assets/7d70facb-d4fc-412f-95b4-34045c8832ff" />
+
+## Writing DockerFiles
+
+I used the Docker Docs [documentation for writing Docker files](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/).
