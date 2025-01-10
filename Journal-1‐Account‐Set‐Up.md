@@ -27,8 +27,11 @@ To-Do:
 
     📝  I already have docker installed, maybe I can use the original docker I have?
 
-    🚧  
+    ✅ done and documented in [Journal-2-Setting-Up-Docker](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-2%E2%80%90Setting%E2%80%90Up%E2%80%90Docker).
 
 6. Create a new image and container from the bcb420 Dockerfile - see - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
 
-    🚧  
+    ✅  done!
+  <img width="743" alt="Screenshot 2025-01-10 at 10 47 14 AM" src="https://github.com/user-attachments/assets/7d70facb-d4fc-412f-95b4-34045c8832ff" />
+
+ 
