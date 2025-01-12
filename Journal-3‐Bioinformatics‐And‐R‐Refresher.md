@@ -46,13 +46,81 @@ It is common for transcription factors to stimulate or repress the expression of
 ### Storing Data
 
 > #### Learning Objectives
-> This unit will:
-> * Introduce principles of storing data in different formats and principles of supporting storage, maintenance, and retrieval with different tools;
-> * Implement relational data models as lists of data frames in R;
-> * Develop code for this purpose and teach how to work with such code;
-> * Find the closest homologue of Mbp1 in MYSPE.
+> After working through this unit you:
+> * can recommend alternatives for storing data, depending on the context and objectives;
+> * can create, edit and validate JSON formatted data;
+> * have practiced creating a relational database as a list of dataframes;
+> * can query the database directly, and via cross-referenc ing tables;
+> * have discovered the closest homologue to yeast Mbp1 in MYSPE;
+> * have added key information about this protein to the database;
+
+Storage Methods:
+* text files
+* spreadsheets (excel, google sheets)
+* R objects (tables, dataframes)
+* database systems (MySQL, PostgreSQL)
+
+Aims of Data Storage:
+* scalability: ability to scale with your project, hold lots of information.
+* concurrency: when several users need to access data at the same time, need to be able to handle several connections.
+* ACID compliance:
+  * **atomicity**: each transcation is handled "indivisibly", either succeeds fully or not at all.
+  * **consistency**: any transcation will bring the database from one valid state to another.
+  * **isolation**: any concurrent execution of transcations results in the exact same database state as if transactions would have been executed serially (one after another).
+  * **durability**: a committed transaction remains permanently committed, even in the event that the database crashes or later errors occur.
+
+#### Task 3
+* Open RStudio and load the ABC-units R project. If you have loaded it before, choose File → Recent projects → ABC-Units. If you have not loaded it before, follow the instructions in the [RPR-Introduction unit](http://steipe.biochemistry.utoronto.ca/abc/index.php/RPR-Introduction).
+* Choose Tools → Version Control → Pull Branches to fetch the most recent version of the project from its GitHub repository with all changes and bug fixes included.
+* Type init() as requested.
+* Open the file BIN-Storing_data.R and follow the instructions.
 
 ### Bioinformatics Databases
+
+> #### Learning Objectives
+> After working through this unit you:
+> * can define the four ACID requirements for tranactional integrity of databases;
+> * are familar with a spectrum of database and Web service offerings in bioinformatics.
+
+#### Task 4
+* Read the introductory notes on [construction principles for large, multi-user, scalable database systems](https://bcb420-2025.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf).
+* Visit the current [Database Issue of NAR](https://academic.oup.com/nar/issue/49/D1) and browse the titles.
+* Read the editorial article in this issue: Galperin et al. (2017) The 24th annual Nucleic * Acids Research database issue: a look back and upcoming changes. Nucleic Acids Res 45:D1-D11. (pmid: 28053160) [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/28053160) ][ [DOI](https://academic.oup.com/nar/article/45/D1/D1/2770636) ] [Abstract]
+* Visit the current [Web Service Issue of NAR](https://academic.oup.com/nar/issue/49/W1) and browse the titles. Read the editorial article on this issue.
+
+<img width="593" alt="Screenshot 2025-01-12 at 12 54 47 PM" src="https://github.com/user-attachments/assets/20da246f-84a2-45d5-872a-e0aac85ee10d" />
+
+**Interfaces**:
+* users are provided with a GUI for easy access.
+* applications need an API to call the database system.
+* other information systems may need access through code libraries.
+* the database administrator uses a command line interface to manage user priveledges, install new schemata, deploy procedures, etc.
+
+**Query System**: 
+* evaluates all interation requests, translates them into correct and consistent commands for the actual storage engine.
+
+**Storage Management**: 
+* responsible to effect the actual transactions of the data: adding new data, modifying existing records, deleting data, or retrieving data according to complex relationships. 
+* need to implement ACID, from previous section.
+
+**Data Objects**:
+* index tables that allow fast, scalable retrieval of data items.
+* stored procedures or scripts that perform complex database operations.
+* data dictionary that describes the nature of the tables, holds user login and privilege info, and records key configuration settings.
+
+**Primary Databases** are archives of experimental results:
+* GenBank: nucleic acid sequences
+* dbEST: expressed sequence tags (mRNA fragments)
+* PDB: macromolecular structure
+* PubMed: publications
+
+**Secondary Databases** curate compilations and interpretations:
+* SwissProt: protein sequence and annotation
+* RefSeq: a non-redundant, annotated set of sequences at GenBank
+* UniGene: clusters of ESTs
+* PDBsum: structure annotations
+* KEGG: pathways curated from review articles
+* OMIM: genetic disease reviews
 
 
 ### The NCBI Database and Services
