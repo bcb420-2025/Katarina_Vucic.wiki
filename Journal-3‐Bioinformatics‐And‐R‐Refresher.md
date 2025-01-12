@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 12, 2024 \
 Estimated Time: 6 hours \
-Time Taken: __ hours \
-Amount of Time Taken: 11:40-__
+Time Taken: 2 hours \
+Amount of Time Taken: 11:40 - 13:40
 
 ----
 
@@ -125,24 +125,50 @@ Aims of Data Storage:
 
 ### The NCBI Database and Services
 
+> #### Learning Objectives
+> After working through this unit you:
+> * can find the RefSeq Protein record for the Mbp1 homologue in MYSPE;
+> * are familar with the NCBI databases, and how Entrez cross-references them;
+> * can confidently apply the correct field codes to search for specific entries.
 
-### Miscellaneous Databases for Bioinformatics
+#### Task 6
+* **Access the NCBI website at http://www.ncbi.nlm.nih.gov/**
+* **In the search bar, enter mbp1 and click Search.**
+* **On the resulting page, look for the Protein section and click on the link. What do you find?** There are 4316 results for mbp1 in the protein section. There is a different result for the protien in each species, the top few are [MBP1, partial [Candida africana]](https://www.ncbi.nlm.nih.gov/protein/KAG8203468.1), [MBP1 [Arabidopsis thaliana]](https://www.ncbi.nlm.nih.gov/protein/AAA85583.1), [MBP1 [Saccharomyces cerevisiae synthetic construct]](https://www.ncbi.nlm.nih.gov/protein/WNF19753.1).
 
+#### Task 7
+* Navigate to the [Entrez Help Page](https://www.ncbi.nlm.nih.gov/books/NBK3837/) and read about the Entrez system, especially about: Boolean operators, wildcards, limits, and filters.
+* You should minimally understand: How to search by keyword; How to search by gene or protein name; How to restrict a search to a particular organism.
 
-### Data Integration
+<img width="795" alt="Screenshot 2025-01-12 at 1 22 33 PM" src="https://github.com/user-attachments/assets/ba6ef393-b937-4c96-b072-91d09299e89e" />
 
+#### Task 8
+* With this knowledge we can restrict the search to proteins called "Mbp1" that occur in Baker's Yeast. Return to the [Global Search page](https://www.ncbi.nlm.nih.gov/) and in the search field, type:
+* Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]
 
-### Expression Analysis
+#### Task 9
+* Note down the RefSeq ID and the UniProt (SwissProt) ID of Mbp1 in your journal.
+* Follow the link to the RefSeq entry [NP_010227.1](https://www.ncbi.nlm.nih.gov/protein/NP_010227.1).
+* Explore the page and explore these links (note the contents in your journal):
+  * Under "Analyze this Sequence": [Identify Conserved Domains](https://www.ncbi.nlm.nih.gov/Structure/cdd/wrpsb.cgi?INPUT_TYPE=live&SEQUENCE=NP_010227.1)
+  * Under "Protein 3D Structure": [See all 3 structures...](https://www.ncbi.nlm.nih.gov/structure?Db=structure&DbFrom=protein&Cmd=Link&LinkName=protein_structure&LinkReadableName=Structure&IdsFromResult=6320147)
+  * Under "Pathways for the MBP1 gene": [Cell cycle - yeast](https://www.ncbi.nlm.nih.gov/biosystems/958?Sel=geneid:851503#show=genes)
+  * Under "Related information": [Homologs of the MBP1 gene](https://www.ncbi.nlm.nih.gov/homologene?Db=homologene&Cmd=Retrieve&list_uids=34457)
+  * As we see, this is a good start page to explore all kinds of databases at the NCBI via cross-references.
 
+RefSeqID: [NP_010227.1](https://www.ncbi.nlm.nih.gov/protein/NP_010227.1) /
+Swiss-Prot: [P39678.1](https://www.ncbi.nlm.nih.gov/protein/P39678.1) /
+Conserved Domains: ankryin repeat and KilA-N domain.
+Protein Structures: \
+<img width="696" alt="Screenshot 2025-01-12 at 1 32 26 PM" src="https://github.com/user-attachments/assets/373f5523-8bc3-48da-847c-f2e6a1b1e8e4" />
+Homologs for MBP1: \
+<img width="938" alt="Screenshot 2025-01-12 at 1 33 57 PM" src="https://github.com/user-attachments/assets/b86e6f17-f441-4c90-a154-c949660155bd" />
 
-### The NCBI GEO Gene Expression Database
-
-
-### Discovering Differentially Expressed Genes
-
-
-### Multiple Testing and Significance
-
-
-### GEO2R
+#### Task 10
+* Return back to the [MBP1 RefSeq record](https://www.ncbi.nlm.nih.gov/protein/NP_010227.1.
+* Find the PubMed link under Related information in the right-hand margin and explore it. These are links that are directly related to the NP_010227 sequence in the database.
+* Next follow the link to ["PubMed (Weighted)"](https://www.ncbi.nlm.nih.gov/pubmed?LinkName=protein_pubmed_weighted&from_uid=6320147) which applies a weighting algorithm to find broadly relevant information - an example of literature data mining. PubMed(weighted) appears to give a pretty good overview of systems-biology type, cross-sectional and functional information.
+* But it does not find all Mbp1 related literature.
+  * On any of the PubMed pages open the Advanced query page and study the keywords that apply to PubMed searches. These are actually quite important and useful to remember. Make yourself familiar with the section on [Search field descriptions and tags](https://www.ncbi.nlm.nih.gov/books/NBK3827/) in the PubMed help document, (in particular [DP], [AU], [TI], and [TA]), how you use the History to combine searches, and the use of AND, OR, NOT and brackets. Understand how you can restrict a search to reviews only, and what the link to Related citations... is useful for[1](https://bcb420-2025.github.io/Bioinfo_Basics/geo2r.html#fn1).
+  * Now find publications from anywhere in PubMed with Mbp1 in the title. In the result list, follow the links for the two Biochemistry papers, by Taylor et al. (2000) and by Deleeuw et al. (2008). Download the PDFs, these manuscripts will be needed in a later unit.
 
