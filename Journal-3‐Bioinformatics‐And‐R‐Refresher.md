@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: January 12, 2024 \
 Estimated Time: 6 hours \
 Time Taken: 2 hours \
-Amount of Time Taken: 11:40 - 13:40
+Amount of Time Taken: 11:40 - 13:40, 21:00 - 22:00
 
 ----
 
@@ -171,4 +171,80 @@ Homologs for MBP1: \
 * But it does not find all Mbp1 related literature.
   * On any of the PubMed pages open the Advanced query page and study the keywords that apply to PubMed searches. These are actually quite important and useful to remember. Make yourself familiar with the section on [Search field descriptions and tags](https://www.ncbi.nlm.nih.gov/books/NBK3827/) in the PubMed help document, (in particular [DP], [AU], [TI], and [TA]), how you use the History to combine searches, and the use of AND, OR, NOT and brackets. Understand how you can restrict a search to reviews only, and what the link to Related citations... is useful for[1](https://bcb420-2025.github.io/Bioinfo_Basics/geo2r.html#fn1).
   * Now find publications from anywhere in PubMed with Mbp1 in the title. In the result list, follow the links for the two Biochemistry papers, by Taylor et al. (2000) and by Deleeuw et al. (2008). Download the PDFs, these manuscripts will be needed in a later unit.
+
+----
+
+## R
+
+### Getting Help for R
+
+Commands:
+* `help({func})` or `?{func}`: access help documentation for function func.
+* `help.search({term})` or `??{term}`: looks for documentation that matches term in function names, titles, and descriptions across all installed package.
+* `apropos({term})`: searches object names that contain the string term (case insensitive).
+
+### Basics of R Syntax
+
+Basic Operators:
+* `+`, `-`, `*`, `/`, `^`: add, subtract, multiply, divide, exponent
+* `log`: takes the log (base e)
+* `%%`, `%/%`: modulo (remainder), integer division
+* `TRUE`, `FALSE`, `! TRUE`, `! FALSE`: boolean is uppercase and space between negation and boolean
+* `==`, `!=`, `<`, `<=`, `>`, `>=`: binary operators
+* `&`, `|`: AND, OR
+* `<-`: assignment operator
+* `=`: used in function arguments
+
+New things to note:
+* If an expression is wrapped in parantheses `(...)`, when it is evaluated it will print its value as well. So `(numbers <- sample(1:20, 5))` will print the value of numbers when run.
+
+### R Scalars and Vectors
+
+Data Types:
+* `scalar`: single value.
+* `vector`: ordered sequences of scalars that must all have the same data type, not immutable (can grow and shrink). you can add to any index you would like and R will fill the in-between with NAs.
+* `matrix`: vectors for which one or more dimensions have been defined, must all have the same data type.
+* `data frame`: spreadsheet like objects, columns are like vectors and all columns must have the same length, but within one data frame columns can have different data types.
+* `list`: general collection of data items, they can contain items of any type and kind, including matrices, functions, dataframes, and other lists.
+
+Certainly! Here's a bullet point section defining the scalar types in R:
+
+Scalar Types: (logical < integer < numeric < complex < character)
+* `logical`: boolean values, either TRUE or FALSE (or NA for missing).
+* `integer`: whole numbers without decimal points, e.g., 1L, 100L (-L suffix denotes integer).
+* `numeric` (or `double`): real numbers with decimal points, e.g., 3.14, -0.01.
+* `complex`: numbers with real and imaginary parts, e.g., 1+2i.
+* `character`: text strings enclosed in quotes, e.g., "hello", 'world'.
+
+Special Values:
+* `NA`: represents missing or undefined data, available for each basic type (NA, NA_integer_, NA_real_, NA_character_).
+* `NULL`: represents the absence of an object or an empty set.
+* `Inf` and `-Inf`: represent positive and negative infinity.
+* `NaN`: stands for "Not a Number", result of undefined mathematical operations.
+
+Commands:
+* `length(x)`: length of object x
+* `typeof(x)`: returns the type of the 
+* `x[i]`: take the ith element of a vector, with 1 being the first element. can also do this with a vector, and it will return the items at the indices in the vector. can do this will negative indices as well, and it will remove those elements. can subset with boolean expressions or by name. calling x[1] is equivalent to x for scalars, it will return the element.
+* `as.type(x)`: casts x to type, uses the scalar type hierarchy (raw < logical < integer < numeric/double < complex < character < list).
+* `identical(a, b)`: checks if a and b are identical.
+* `numL`: to make num an integer put L after it.
+* `c(...)`: concatenates elements into a vector.
+* `class(x)`: returns the class/type of x.
+* `head(x, n)`: returns the n first elements of x.
+* `tail(x, n)`: returns the n last elements of x.
+* `a:b`: range operator, generates a sequence and returns it as a vector (inclusive).
+* `seq(from=a, to=b, by=c)`: generates a sequences from a to b every c elements.
+* `summary(x)`: returns basic statistics of a vector x.
+* `names(summary(x))`: return names of the statistics generated by summary of x.
+* `dim(x)`: returns the dimensions of x. subsetting by a number, dim(x)[i] returns the ith dimension of x.
+* `dim(x) <- c(a,b)`: give vector x the dimensions a rows and b columns (elements go r1c1, r2c1, r1c2, r2c2, etc.).
+* `matrix(x, nrow=a, ncol=b)`: create a matrix with data x with a rows and b columns.
+* `array(x, dim=n)`: create an array with data x and length(data) n.
+* `rbind(a, b)`: bind a and b together by the rows.
+* `cbind(a, b)`: bind a and b together by the columns.
+
+
+
+
 
