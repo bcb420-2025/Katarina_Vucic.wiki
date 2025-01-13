@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
-Date: January 12, 2024 \
+Date: January 12, 2024, January 13, 2024 \
 Estimated Time: 6 hours \
-Time Taken: 3 hours \
-Amount of Time Taken: 11:40 - 13:40, 21:00 - 22:00
+Time Taken: 4 hours \
+Amount of Time Taken: 11:40 - 13:40 (12), 21:00 - 22:00 (12), 12:30 - 13:30 (13)
 
 ----
 
@@ -241,3 +241,126 @@ Commands:
 * `array(x, dim=n)`: create an array with data x and length(data) n.
 * `rbind(a, b)`: bind a and b together by the rows.
 * `cbind(a, b)`: bind a and b together by the columns.
+
+### Data Frames
+
+Create a data frame: \
+```
+( plasmidData <- read.table(
+                    file.path("data_files","plasmidData.tsv"),
+                    sep="\t",
+                    header=TRUE,
+                    stringsAsFactors = FALSE) )
+```
+If stringsAsFactors = TRUE, R will convert all strings in the input to factors which may cause problems.
+
+Functions:
+* `rownames(df)`: display rownames
+* `nrow(df)`: display number of rows
+* `ncol(df)`: display number of cols
+* `df[{rowname}, ]`: retrieve one row, remove if negative
+* `df[ , {colname}]`: retrieve one column, remove if negative
+* `rbind(a, b)`: bind a and b together by the rows.
+* `cbind(a, b)`: bind a and b together by the columns.
+
+### Lists
+
+Create a list: 
+```
+pUC19 <- list(size=2686, marker="ampicillin", ori="ColE1", accession="L01397", BanI=c(235, 408, 550, 1647) )
+```
+
+To retrieve elements from a column you need to iterate through all list elements (cannot directly access): 
+```
+plasmidDB <- list()
+plasmidDB[["pUC19"]] <- pUC19
+lapply(plasmidDB, function(x) { return(x$ori) })
+```
+
+### Subsetting and filtering R objects
+
+Subsetting:
+* `[]`: extracts one or more elements defined within the brackets.
+* `[[ ]]`: extracts a single element defined within the brackets.
+* `$`: extracts a single named element.
+
+“Elements” are not necessarily scalars, but can apply to a row, column, or more complex data structure. But a “single element” can’t be a range or collection.
+
+```
+plasmidData[1, ] # row 1
+plasmidData[c(1, 2), ] # row 1 and 2
+plasmidData[c(1, 2, 1, 2, 1, 2), ] # row 1, 2, 1 again (1.1), 2 again (2.1), 1 again (1.2), 2 again (2.2)
+plasmidData[ , 2 ] # col 2
+plasmidData[, "Name"] # col "Name"
+plasmidData$Name      # col "Name"
+plasmidData$Ori != "ColE1" # vector of bools
+plasmidData$Size > 3000 # vector of bools
+plasmidData$Name[plasmidData$Ori != "ColE1"] # rows in col "Name" with col "Ori" not "ColE1"
+order(plasmidData$Size) # order results of subset
+grep("Tet", plasmidData$Marker) # matches substring and returns a vector of indices
+```
+
+### Control Structures of R
+
+Conditional Expressions:
+* `!`: not equals
+* `==`: equals
+* `<`: less than
+* `>`: greater than
+* `<=`: less than or equal
+* `>=`: greater than or equal
+* `all`: are all values in the set TRUE
+* `any`: are any of the values in the set TRUE
+* `exists`: does the object exist
+* `is.character`: is the object of type character
+* `is.factor`: is the object of type factor
+* `is.integer`: is the object of type integer
+* `is.null`: is the object null
+* `is.na`: is the object NA
+* `is.nan`: is the object infinite.
+* `is.numeric`: is the object of type numeric
+* `is.unsorted`: is the object sorted
+* `is.vector`: is the object of type vector
+
+If/else control block:
+```
+# Code pattern
+if (<conditional expression evaluates to TRUE>) {
+    <execute this block>
+} else if (<expression evaluates to TRUE>) {
+    <execute this block>
+} else {
+    <execute this block>
+}
+```
+
+The single operators `&` and `|` are vectorizes, whereas the double operators `&&` and `||` short-circuit. Use the single operators for subsetting since they are vectorized, but the double operators in control blocks since they abort after the first TRUE is encountered (singles will throw an error).
+
+If/Else is a vectorized operation!
+```
+# ifelse - if runif(1) > 0.5 then "pickles" otherwise "cucumbers"
+ifelse(runif(1) > 0.5, "pickles", "cucumbers")
+```
+
+For control block:
+```
+# Code block
+for (<conditional expression>) {
+    <execute this block>
+}
+```
+
+Example for loop conditions:
+* `(i in 1:N) 
+* `(fileName in dir())` 
+* `(gene in data$name)` 
+* `(column in colnames(expressionTable))` 
+* `(i in seq_along(v))`: where v is a vector. builds a vector of indeices over its argument, best to use this instead of (i in 1:length(v)) since the latter will include 0.
+
+While control block:
+```
+# Code block
+while (<conditional expression>) {
+    <execute this block>
+}
+```
