@@ -200,21 +200,19 @@ New things to note:
 
 ### R Scalars and Vectors
 
-Data Types:
-* `scalar`: single value.
-* `vector`: ordered sequences of scalars that must all have the same data type, not immutable (can grow and shrink). you can add to any index you would like and R will fill the in-between with NAs.
-* `matrix`: vectors for which one or more dimensions have been defined, must all have the same data type.
-* `data frame`: spreadsheet like objects, columns are like vectors and all columns must have the same length, but within one data frame columns can have different data types.
-* `list`: general collection of data items, they can contain items of any type and kind, including matrices, functions, dataframes, and other lists.
-
-Certainly! Here's a bullet point section defining the scalar types in R:
-
 Scalar Types: (logical < integer < numeric < complex < character)
 * `logical`: boolean values, either TRUE or FALSE (or NA for missing).
 * `integer`: whole numbers without decimal points, e.g., 1L, 100L (-L suffix denotes integer).
 * `numeric` (or `double`): real numbers with decimal points, e.g., 3.14, -0.01.
 * `complex`: numbers with real and imaginary parts, e.g., 1+2i.
 * `character`: text strings enclosed in quotes, e.g., "hello", 'world'.
+
+Data Types:
+* `scalar`: single value.
+* `vector`: ordered sequences of scalars that must all have the same data type, not immutable (can grow and shrink). you can add to any index you would like and R will fill the in-between with NAs.
+* `matrix`: vectors for which one or more dimensions have been defined, must all have the same data type.
+* `data frame`: spreadsheet like objects, columns are like vectors and all columns must have the same length, but within one data frame columns can have different data types.
+* `list`: general collection of data items, they can contain items of any type and kind, including matrices, functions, dataframes, and other lists.
 
 Special Values:
 * `NA`: represents missing or undefined data, available for each basic type (NA, NA_integer_, NA_real_, NA_character_).
@@ -243,8 +241,3 @@ Commands:
 * `array(x, dim=n)`: create an array with data x and length(data) n.
 * `rbind(a, b)`: bind a and b together by the rows.
 * `cbind(a, b)`: bind a and b together by the columns.
-
-
-
-
-
