@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 12, 2024, January 13, 2024 \
 Estimated Time: 6 hours \
-Time Taken: 4 hours \
-Amount of Time Taken: 11:40 - 13:40 (12), 21:00 - 22:00 (12), 12:30 - 13:30 (13)
+Time Taken: 5 hours \
+Amount of Time Taken: 11:40 - 13:40 (12), 21:00 - 22:00 (12), 12:30 - 13:30 (13), 20:45 - 21:45 (13)
 
 ----
 
@@ -13,6 +13,8 @@ This journal will be split into 2 main sections: Bioinformatics and R. Since I h
 ----
 
 ## Bioinformatics
+
+Notes based off [BCB420-2025 GitHub Wiki Page for Bioinfo-Basics](https://bcb420-2025.github.io/Bioinfo_Basics/).
 
 ### Abstractions for Bioinformatics
 
@@ -175,6 +177,8 @@ Homologs for MBP1: \
 ----
 
 ## R
+
+Notes based off [BCB420-2025 GitHub Wiki Page for R-Basics](https://bcb420-2025.github.io/R_basics/).
 
 ### Getting Help for R
 
@@ -364,3 +368,86 @@ while (<conditional expression>) {
     <execute this block>
 }
 ```
+
+### R Functions
+
+Functions in R consist of:
+* arguments: inputs provided when calling a function.
+* parameters: variable names that represent the arguments inside the function.
+* return values: outputs produced by the function, which can be assigned to a variable or used directly.
+
+The function definition pattern:
+```
+<myName> <- function(<myArguments>) {
+  # <documentation!>
+    result <- <do something with the parameters>
+    return(result)
+}
+```
+
+Functions can be built-in (predefined in R  like `cos()`, `log()`) or user-defined (created by users).
+
+Functions are called by their name, followed by arguments in parentheses:
+* positional arguments: `add(3, 5)`
+* named arguments: `complex(real = 0, imaginary = pi)`
+* mixed arguments: `complex(1, imaginary = pi)`
+
+
+```
+cos(pi) # -1 
+sin(30 * pi / 180) # 0.5 (convert degrees to radians first)
+exp(1) # 2.718282 (e)
+log(e) # 1 (natural log by default)
+log(1000) / log(10) # 3 (convert to base 10)
+log(1000) / log(2) # 10 (convert to base 2)
+complex(real = 0, imaginary = pi)  # 0+3.141593i
+```
+
+Function Arguments:
+* default (in order) values are used when arguments are not explicitly provided.
+* named arguments allow you to switch up the order.
+* argument abbreviations are allowed but poor practice.
+* if not all provided, function will use the default, and if no default it will return an error.
+* [~] type only function name in the command line to get code (or alt listed below)
+
+S3 Methods (if [~] gives UseMethod()): 
+* from R's S3 object oriented system, also called a "generic"
+* dispatches to more specific code, depending on the type of the paramete it is being given.
+* `methods({function})`: shows specific methods that are defined
+* `getAnywhere({function}.{class})` shows code for method
+
+Primitives (if [~] gives .Call(C_)): 
+* functions that are compiled in C programming language for efficiency.
+* need to google search these.
+
+### R Plots
+
+Base Plots:
+* `plot()`
+* `pie()`
+* `hist()`
+* `stripchart()`
+* `stem()`
+* `barplot()`
+* `boxplot()`
+
+Code:
+* `plot(x, y)`: creates scatterplots for x and y data.
+* `rug(x)`: add rug representation for additional visualization.  
+* `barplot(table(round(y)))`: visualize data frequency of y.
+* `hist(x, breaks=5)`: creates histograms with x data and 5 breaks.  
+* `stripchart(x, add=TRUE)`: overlay stripchart for extra detail.   
+* access histogram data using `hist()` output (like `info$counts`).   
+* `boxplot(x)`: visualize data distribution of x.  
+* `colors()`: full list of names colors.
+
+Colors in Plots:  
+* define colors by numbers (`col=1` for black, `col=4` for blue).  
+* use named colors (`"red"`, `"firebrick"`, `"goldenrod"`).  
+* hex-triplets define colors in R as `#RRGGBB` (RGB values) or `#RRGGBBAA` (RGB with transparency A).
+* built in color palettes (`rainbow()`, `cm.colors()`, `topo.colors()`, `terrain.colors()`, `heat.colors()`).
+* `RColorBrewer` library has palettes as well.
+
+### Coding Style
+
+Refer to [BCB420 2025 GitHib Wiki Page R Coding Style](https://bcb420-2025.github.io/R_basics/r-code-style.html).
