@@ -248,6 +248,8 @@ Commands:
 * `unlist(x)` converts list x to a vector. 
 * `strsplit(x, split)`: split string x according to value split and return list y (must unlist to vector), if no split value does nothing. 
 * `unique(x)`: pulls out unique elements in x.
+* grep(pattern, x): searches for pattern in vector x and returns indices of matches (regex sheet below).
+* grepl(pattern, x): searches for pattern in vector x and returns logical vector indicating whether a match was found (regex sheet below).
 
 ### Data Frames
 
@@ -451,11 +453,9 @@ Colors in Plots:
 * built in color palettes (`rainbow()`, `cm.colors()`, `topo.colors()`, `terrain.colors()`, `heat.colors()`).
 * `RColorBrewer` library has palettes as well.
 
+### Regex
+![image](https://github.com/user-attachments/assets/895869d8-5270-413f-bf38-fabfa0e3135d)
+
 ### Coding Style
 
 Refer to [BCB420 2025 GitHib Wiki Page R Coding Style](https://bcb420-2025.github.io/R_basics/r-code-style.html).
-
-### Additional Notes:
-
-Regex:
-![image](https://github.com/user-attachments/assets/895869d8-5270-413f-bf38-fabfa0e3135d)
