@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 12, 2024, January 13, 2024 \
 Estimated Time: 6 hours \
-Time Taken: 5 hours \
-Amount of Time Taken: 11:40 - 13:40 (12), 21:00 - 22:00 (12), 12:30 - 13:30 (13), 20:45 - 21:45 (13)
+Time Taken: 5.5 hours \
+Amount of Time Taken: 11:40 - 13:40 (12), 21:00 - 22:00 (12), 12:30 - 13:30 (13), 20:45 - 21:45 (13), 13:45 - 14:15 (21)
 
 ----
 
@@ -245,6 +245,9 @@ Commands:
 * `array(x, dim=n)`: create an array with data x and length(data) n.
 * `rbind(a, b)`: bind a and b together by the rows.
 * `cbind(a, b)`: bind a and b together by the columns.
+* `unlist(x)` converts list x to a vector. 
+* `strsplit(x, split)`: split string x according to value split and return list y (must unlist to vector), if no split value does nothing. 
+* `unique(x)`: pulls out unique elements in x.
 
 ### Data Frames
 
@@ -451,3 +454,8 @@ Colors in Plots:
 ### Coding Style
 
 Refer to [BCB420 2025 GitHib Wiki Page R Coding Style](https://bcb420-2025.github.io/R_basics/r-code-style.html).
+
+### Additional Notes:
+
+Regex:
+![image](https://github.com/user-attachments/assets/895869d8-5270-413f-bf38-fabfa0e3135d)
