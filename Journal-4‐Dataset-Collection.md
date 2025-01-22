@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: January 22, 2024 \
 Estimated Time: 10 hours \
 Time Taken: 0.5 hours \
-Amount of Time Taken: 16:00 - 14:30 (22)
+Amount of Time Taken: 16:00 - 16:30 (22)
 
 ----
 
