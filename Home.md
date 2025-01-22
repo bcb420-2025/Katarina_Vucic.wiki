@@ -7,3 +7,4 @@ Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate studen
 * [Journal 1‐Account‐Set‐Up](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-1%E2%80%90Account%E2%80%90Set%E2%80%90Up)
 * [Journal 2‐Setting‐Up‐Docker](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-2%E2%80%90Setting%E2%80%90Up%E2%80%90Docker)
 * [Journal 3‐Bioinformatics‐And‐R‐Refresher](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-3%E2%80%90Bioinformatics%E2%80%90And%E2%80%90R%E2%80%90Refresher)
+* [Journal 4-Dataset Collection](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-4%E2%80%90Dataset-Collection)
