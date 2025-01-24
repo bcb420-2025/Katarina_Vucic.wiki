@@ -19,7 +19,8 @@ Need to find an RNASeq (recommended Bulk RNASeq) database on [GEO](https://www.n
 
 ### Interests
 * cancer: 
-  * breast: i know these pathways the best out of all the cancers, and there is a lot of research into them
+  * breast: i know these pathways the best out of all the cancers, and there is a lot of research into them. could do something like p53, BRCA2, MAPK.
   * liver
 * dementia
   * personal interest, there are some datasets on GO but I have not looked at them in detail.
+* 
