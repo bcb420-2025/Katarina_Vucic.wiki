@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 22, 2024 \
 Estimated Time: 10 hours \
-Time Taken: 0.5 hours \
-Amount of Time Taken: 16:00 - 16:30 (22)
+Time Taken: 1.5 hours \
+Amount of Time Taken: 16:00 - 16:30 (22), 20:30 - 21:30 (26)
 
 ----
 
@@ -23,4 +23,14 @@ Need to find an RNASeq (recommended Bulk RNASeq) database on [GEO](https://www.n
   * liver
 * dementia
   * personal interest, there are some datasets on GO but I have not looked at them in detail.
-* 
+
+### Dataset Deep Dives
+
+#### Dataset 1
+
+I have been digging deep into breast cancer for now, and found a potential paper, although it is a preprint so I will need to read fully and check with Prof Isserlin. 
+
+Paper: [Alteration of DNMT1/DNMT3A by eribulin elicits global DNA methylation changes with potential therapeutic implications for triple-negative breast cancer](https://www.biorxiv.org/content/10.1101/2023.06.09.544426v1). \
+Dataset: [GEO link](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234881). \
+
+❌ Rejected because I found out it was "Methylation profiling by genome tiling array" and not bulk RNA seq.
