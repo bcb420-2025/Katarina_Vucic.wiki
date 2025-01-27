@@ -37,23 +37,23 @@ Dataset: [GSE234881](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE23488
 #### Datatset 2
 
 
-Paper: [Inosine monophosphate dehydrogenase 2 (IMPDH2) modulates response to therapy and chemo-resistance in triple negative breast cancer](https://www.nature.com/articles/s41598-024-85094-5)
-Dataset: [GSE264197](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264197)
+Paper: [Inosine monophosphate dehydrogenase 2 (IMPDH2) modulates response to therapy and chemo-resistance in triple negative breast cancer](https://www.nature.com/articles/s41598-024-85094-5). \
+Dataset: [GSE264197](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264197).
 
 ❌ Reject because the authors did not generate the bulk RNAseq data themselves, and instead performed statistcial analysis on already created datasets, which is the point of this assignment.
 
 
 #### Dataset 3
 
-Paper: N/A
-Dataset: [GSE281158](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281158)
+Paper: N/A.\
+Dataset: [GSE281158](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281158).
 
 ❌ Rejected because there is no paper associated since it is a recent dataset.
 
 
 #### Dataset 4
 
-Paper: [Therapeutic benefits of maintaining CDK4/6 inhibitors and incorporating CDK2 inhibitors beyond progression in breast cancer](https://pubmed.ncbi.nlm.nih.gov/39605351/)
-Dataset: [GSE279160](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279160)
+Paper: [Therapeutic benefits of maintaining CDK4/6 inhibitors and incorporating CDK2 inhibitors beyond progression in breast cancer](https://pubmed.ncbi.nlm.nih.gov/39605351/).\
+Dataset: [GSE279160](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279160).
 
 📝 Pending... it is from a preprint but the experiment looks super interesting.
