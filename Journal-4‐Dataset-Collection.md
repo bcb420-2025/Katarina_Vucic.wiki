@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 22, 2024 \
 Estimated Time: 10 hours \
-Time Taken: 1.5 hours \
-Amount of Time Taken: 16:00 - 16:30 (22), 20:30 - 21:30 (26)
+Time Taken: 2.5 hours \
+Amount of Time Taken: 16:00 - 16:30 (22), 20:30 - 21:30 (26), 12:30 - 14:00 (27)
 
 ----
 
@@ -28,9 +28,32 @@ Need to find an RNASeq (recommended Bulk RNASeq) database on [GEO](https://www.n
 
 #### Dataset 1
 
-I have been digging deep into breast cancer for now, and found a potential paper, although it is a preprint so I will need to read fully and check with Prof Isserlin. 
-
 Paper: [Alteration of DNMT1/DNMT3A by eribulin elicits global DNA methylation changes with potential therapeutic implications for triple-negative breast cancer](https://www.biorxiv.org/content/10.1101/2023.06.09.544426v1). \
-Dataset: [GEO link](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234881). \
+Dataset: [GSE234881](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234881). 
 
-❌ Rejected because I found out it was "Methylation profiling by genome tiling array" and not bulk RNA seq.
+❌ Rejected because it is not bulk RNA seq.
+
+
+#### Datatset 2
+
+
+Paper: [Inosine monophosphate dehydrogenase 2 (IMPDH2) modulates response to therapy and chemo-resistance in triple negative breast cancer](https://www.nature.com/articles/s41598-024-85094-5)
+Dataset: [GSE264197](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264197)
+
+❌ Reject because the authors did not generate the bulk RNAseq data themselves, and instead performed statistcial analysis on already created datasets, which is the point of this assignment.
+
+
+#### Dataset 3
+
+Paper: N/A
+Dataset: [GSE281158](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281158)
+
+❌ Rejected because there is no paper associated since it is a recent dataset.
+
+
+#### Dataset 4
+
+Paper: [Therapeutic benefits of maintaining CDK4/6 inhibitors and incorporating CDK2 inhibitors beyond progression in breast cancer](https://pubmed.ncbi.nlm.nih.gov/39605351/)
+Dataset: [GSE279160](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279160)
+
+📝 Pending... it is from a preprint but the experiment looks super interesting.
