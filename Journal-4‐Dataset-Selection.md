@@ -37,7 +37,7 @@ Dataset: [GSE234881](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE23488
 ❌ Rejected because it is not bulk RNA seq.
 
 
-#### Datatset 2
+#### Dataset 2
 
 
 Paper: [Inosine monophosphate dehydrogenase 2 (IMPDH2) modulates response to therapy and chemo-resistance in triple negative breast cancer](https://www.nature.com/articles/s41598-024-85094-5). \
