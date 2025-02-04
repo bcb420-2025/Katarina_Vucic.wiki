@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: January 22, 2024 \
 Estimated Time: 10 hours \
-Time Taken: 2.5 hours \
-Amount of Time Taken: 16:00 - 16:30 (22), 20:30 - 21:30 (26), 12:30 - 14:00 (27)
+Time Taken: 3 hours \
+Amount of Time Taken: 16:00 - 16:30 (22), 20:30 - 21:30 (26), 12:30 - 14:00 (27), 9:45 - 10:15 (4)
 
 ----
 
@@ -56,4 +56,12 @@ Dataset: [GSE281158](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE28115
 Paper: [Therapeutic benefits of maintaining CDK4/6 inhibitors and incorporating CDK2 inhibitors beyond progression in breast cancer](https://pubmed.ncbi.nlm.nih.gov/39605351/).\
 Dataset: [GSE279160](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279160).
 
-📝 Pending... it is from a preprint but the experiment looks super interesting.
+❌ Rejected... the experiment looks super interesting but I worry that it is too specific for me to derive any unique conclusions.
+
+
+#### Dataset 5
+
+Paper: [Triple-negative breast cancer modifies the systemic immune landscape and alters neutrophil functionality](https://pubmed.ncbi.nlm.nih.gov/39843922/)
+Journal: [GSE264108](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264108)
+
+📝 Pending... this dataset looks very interesting, has Ensembl symbols which would be easy to map, has more samples, is more broad than the other analysis, and I believe I would be able to draw more unique conclusions from it since these authors had a pretty narrow scope and this dataset was only a small part in their experiment.
