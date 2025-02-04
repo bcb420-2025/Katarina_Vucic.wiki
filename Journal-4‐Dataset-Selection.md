@@ -4,6 +4,9 @@ Estimated Time: 2 hours \
 Time Taken: 3 hours \
 Amount of Time Taken: 16:00 - 16:30 (22), 20:30 - 21:30 (26), 12:30 - 14:00 (27), 9:45 - 10:15 (4)
 
+Note: I changed the title of this journal entry to better fit the assignment, and now all of the page history is gone. This notebook was started on January 22 and worked on at the times specified in the "amount of time taken" section above. For further proof, if you compare the revisions in commits
+[e0d6484](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Home/e0d6484f199dddb7b09f1bbc213b56bdfbba38f3) and [f7e0a1d](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Home/f7e0a1d2771aee47b147b60b583dbda503a1e32d), the times and revision align with this change.
+
 ----
 
 ## Selecting an Expression Data Set
