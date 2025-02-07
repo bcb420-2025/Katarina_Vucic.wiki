@@ -4,7 +4,11 @@ Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate studen
 
 ## Katarina's Journal 📔 
 
+### Introduction to the Course
 * [Journal 1‐Account‐Set‐Up](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-1%E2%80%90Account%E2%80%90Set%E2%80%90Up)
 * [Journal 2‐Setting‐Up‐Docker](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-2%E2%80%90Setting%E2%80%90Up%E2%80%90Docker)
 * [Journal 3‐Bioinformatics‐And‐R‐Refresher](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-3%E2%80%90Bioinformatics%E2%80%90And%E2%80%90R%E2%80%90Refresher)
+
+### A1: Dataset Selection and Initial Processing
 * [Journal 4-Dataset Selection](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-4%E2%80%90Dataset-Selection)
+* [Journal 5-Initial Dataset Processing](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-5%E2%80%90Initial-Dataset-Processing)
