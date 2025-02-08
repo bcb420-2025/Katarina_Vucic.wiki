@@ -1,8 +1,8 @@
 Name: Katarina Vucic
 Date: February 7, 2025 - 
 Estimated Time: 6 hours
-Time Taken: 0.5 hours
-Amount of Time Taken: 15:15 - 15:45 (7)
+Time Taken: 1 hours
+Amount of Time Taken: 15:15 - 15:45 (7), 4:45 - 5:15 (8)
 
 ---
 
@@ -75,3 +75,65 @@ bibliography: references.bib
 csl: biomed-central.csl
 ---
 ```
+
+
+## Setting Up the RMarkdown Notebook
+
+To setup the environment for this project, I used the following command:
+```
+docker run -e PASSWORD=bcb420 --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2025-arm64
+```
+
+### Downloading the Dataset
+
+I have run into this error:
+```
+Error in read.table(file.path(download_dir, data_set_geoid, data_filename),  : 
+  more columns than column names
+```
+
+ After running the following code:
+```
+# Package installations
+library(GEOquery)
+
+# Get the GEO description of your dataset
+data_set_geoid <- "GSE264108"
+
+# Get metadata for the file
+gse <- getGEO(data_set_geoid, GSEMatrix = FALSE)
+gse@header$summary
+
+# Get names of supplementary files
+# I will use the non-normalized one [0]
+sfilenames <- getGEOSuppFiles(data_set_geoid, fetch_files = FALSE)
+sfilenames$fname
+
+data_filename <- sfilenames$fname[1]
+
+download_dir <- file.path(getwd())
+missing_files <- sfilenames$fname[!unlist(
+  lapply(sfilenames$fname, FUN=function(x){
+    file.exists(
+      file.path(download_dir,data_set_geoid,x))}))]
+
+if(length(missing_files) >0){
+  for(i in 1:length(missing_files)){
+    #get the supplementary files
+    sfiles = getGEOSuppFiles(data_set_geoid,
+                             filter_regex = missing_files[i],
+                             baseDir = download_dir,
+                             fetch_files = TRUE)
+  }
+}
+
+proj_data <- read.table(
+  file.path(download_dir,data_set_geoid,data_filename),
+  header=TRUE,
+  check.names=TRUE)
+dim(proj_data)
+```
+
+I am unsure of what the error could be, it seems that the data is not downloading properly though. I will come back to it in a bit since I spent a good 15 minutes trying to debug.
