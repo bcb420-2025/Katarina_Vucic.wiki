@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: February 7, 2025 - \
 Estimated Time: 6 hours \
-Time Taken: 1 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - __:__ (9)
+Time Taken: 2.45 hours \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9)
 
 ---
 
