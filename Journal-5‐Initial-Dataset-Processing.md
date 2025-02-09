@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: February 7, 2025 - \
 Estimated Time: 6 hours \
 Time Taken: 1 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 4:45 - 5:15 (8) \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - __:__ (9)
 
 ---
 
@@ -136,4 +136,10 @@ proj_data <- read.table(
 dim(proj_data)
 ```
 
-I am unsure of what the error could be, it seems that the data is not downloading properly though. I will come back to it in a bit since I spent a good 15 minutes trying to debug.
+⚠️ I am unsure of what the error could be, it seems that the data is not downloading properly though. I will come back to it in a bit since I spent a good 15 minutes trying to debug.
+
+✅ There were issues with reading the table because the data is tab-separated. I noticed this by running `?read.table` and saw the seperator default is `sep=""`. Adding `sep="\t" fixed the issue and now the data imports fine!
+
+### Dataset Cleaning and Sample Filtering
+
+It was a little difficult to identify the sample types but I got the samples mapped as best as possible. Additionally I have decided to use data.frames to store my data, as I am more familiar with that syntax.
