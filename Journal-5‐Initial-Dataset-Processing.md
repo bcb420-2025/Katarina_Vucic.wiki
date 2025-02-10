@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: February 7, 2025 - \
 Estimated Time: 6 hours \
-Time Taken: 2.45 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9)
+Time Taken: 5.45 hours \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9)
 
 ---
 
@@ -143,3 +143,23 @@ dim(proj_data)
 ### Dataset Cleaning and Sample Filtering
 
 It was a little difficult to identify the sample types but I got the samples mapped as best as possible. Additionally I have decided to use data.frames to store my data, as I am more familiar with that syntax.
+
+This dataset has 9000 genes assosciated with it.
+
+`sample_dt`:
+* "sample": sample accession number.
+* "sampleCondition": the sample condition identifier.
+* "cellType": where the cells are taken from, here it is blood.
+* "diseaseState": whether the sample is from a healthy or tnbc patient.
+* "treatmentProtocol": no treatment protocol for any samples.
+
+The sample accession numbers are moved to the rows of the dataset. 
+
+The dataset is filtered down to ~3000 genes after removing those not present in <7 samples. I will look into different filters to prevent removing so much data.
+
+There is a good amount of separation between TNBC and Healthy patients. However, there is a lot of variance across samples which may cause issues with the downstream analysis. This data follows a similar mean-variance trend as the lecture dataset, which may cause issues with edgeR downstream.
+
+
+### Identifier Mapping
+
+Luckily the data is already mapped to human genes, so pulling out the identifiers was quite easy! All that is left to do with the identifiers is to determine how to deal with duplicate or empty entries.
