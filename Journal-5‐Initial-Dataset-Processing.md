@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: February 7, 2025 - \
 Estimated Time: 6 hours \
-Time Taken: 6.45 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9)
+Time Taken: 8.25 hours \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45
 
 ---
 
@@ -160,6 +160,57 @@ The dataset is filtered down to ~3000 genes after removing those not present in 
 There is a good amount of separation between TNBC and Healthy patients. However, there is a lot of variance across samples which may cause issues with the downstream analysis. This data follows a similar mean-variance trend as the lecture dataset, which may cause issues with edgeR downstream.
 
 
-### Identifier Mapping
+## Identifier Mapping
 
 Luckily the data is already mapped to human genes, so pulling out the identifiers was quite easy! All that is left to do with the identifiers is to determine how to deal with duplicate or empty entries.
+
+### Duplicate Genes
+
+There are 93 rows of duplicate genes, and 17 duplicate gene ids.
+* Y_RNA         
+* SNORA19
+* DNAJC9-AS1
+* SNORA74
+* WDFY4
+* LINC01481
+* EMG1
+* Metazoa_SRP
+* U6
+* SNORA11
+* TMEM256-PLSCR3
+* U3
+* uc_338
+* MATR3
+* SNORA40
+* PRICKLE4
+* SNORA7
+
+After cleaning, there is only 3 duplicates for one gene name `Y_RNA`. I am currently looking into how to deal with this.
+
+## Discussion
+Why is the dataset of interest to you?
+
+
+What are the control and test conditions of the dataset?
+* Control: Healthy Donor (HD) samples
+* Condition: metastatic Triple Negative Breast Cancer (mTNBC) samples
+
+How many samples in each of the conditions of your dataset?
+* Each condition had 7 samples.
+
+Were there expression values that were not unique for specific genes? How did you handle these?
+
+
+Were there expression values that could not be mapped to current HUGO symbols?
+* No, each gene was mapped to a HGNC symbol
+
+
+Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
+
+
+How did you handle replicates?
+* First, I filtered out all genes present in less than 7 samples.
+* I only have one gene remaining, `Y_RNA`, so I looked at the 
+
+
+What is the final coverage of your dataset?
