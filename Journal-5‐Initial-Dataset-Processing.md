@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: February 7, 2025 - \
 Estimated Time: 6 hours \
-Time Taken: 8.25 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45
+Time Taken: 14.75 hours \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45 (10), 16:00 - 17:30 (10), 18:45 - 19:45 (10), 22:30 - 01:30 (11)
 
 ---
 
@@ -146,7 +146,7 @@ It was a little difficult to identify the sample types but I got the samples map
 
 This dataset has 9000 genes assosciated with it.
 
-`sample_dt`:
+`sample_df`:
 * "sample": sample accession number.
 * "sampleCondition": the sample condition identifier.
 * "cellType": where the cells are taken from, here it is blood.
@@ -154,6 +154,14 @@ This dataset has 9000 genes assosciated with it.
 * "treatmentProtocol": no treatment protocol for any samples.
 
 The sample accession numbers are moved to the rows of the dataset. 
+
+To remove low read counts I looked at how many of each sample is in the dataset. 
+```
+sample_dt <- data.table::data.table(sample_df)
+sample_dt[, (count = .N), by = sample_dt$diseaseState]
+```
+
+Since there are 7 samples in each case I decided to remove any genes present in less than 7 samples.
 
 The dataset is filtered down to ~3000 genes after removing those not present in <7 samples. I will look into different filters to prevent removing so much data.
 
@@ -185,7 +193,62 @@ There are 93 rows of duplicate genes, and 17 duplicate gene ids.
 * PRICKLE4
 * SNORA7
 
+At first, I wanted to see if there were any similarities between these duplicates. I used gprofiler but could not find anything significant so I took out the code.
+```
+library(gprofiler2)
+gostres <- gost(query = dup_genes$ensembl_gene_id, organism = "hsapiens")
+
+head(gostres$result)
+```
+
 After cleaning, there is only 3 duplicates for one gene name `Y_RNA`. I am currently looking into how to deal with this.
+
+I struggled a lot with figuring out how to deal with duplicate genes. Ultimately, I decided to average the duplicates after examining their distribution across samples using a line plot.
+
+```
+# identify duplicate gene identifiers in the tnbc_data
+dup_genes <- tnbc_data[duplicated(tnbc_data$external_gene_id),]
+
+# retrieve duplicate ids in filtered_tnbc_data
+filtered_dup_genes <- rownames(filtered_tnbc_data)[rownames(filtered_tnbc_data) %in% dup_genes$ensembl_gene_id]
+print(tnbc_data[filtered_dup_genes, c("ensembl_gene_id", "external_gene_id")])
+
+# retrieve counts for duplicated data
+filtered_dup_tnbc_data <- data.frame(filtered_tnbc_data[rownames(filtered_tnbc_data) %in% c("ENSG00000207034", "ENSG00000202019", "ENSG00000222852"), ])
+
+plot_filtered_dup_tnbc_data <- filtered_dup_tnbc_data
+plot_filtered_dup_tnbc_data$gene <- rownames(filtered_dup_tnbc_data)
+
+# reshape the data from wide to long format
+plot_filtered_dup_tnbc_data <- plot_filtered_dup_tnbc_data %>%
+  pivot_longer(cols = -gene, names_to = "sample", values_to = "expression")
+
+# plot the expression data per sample for Y_RNA
+ggplot(plot_filtered_dup_tnbc_data, aes(x = sample, y = expression, color = gene, group = gene)) +
+  # draw line 
+  geom_line(size = 1) + 
+  # draw points
+  geom_point(size = 2) + 
+  theme_minimal() +
+  labs(title = "Y_RNA Gene Counts Across Samples",
+       x = "Sample",
+       y = "Counts") +
+  # angle text so sample is readable
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+
+# average the sample counts for the duplicated genes.
+filtered_tnbc_data["ENSG00000207034", ] <- colMeans(filtered_dup_tnbc_data, na.rm = TRUE)
+
+# remove duplicate rows
+filtered_tnbc_data <- filtered_tnbc_data[!(rownames(filtered_tnbc_data) %in% c("ENSG00000202019", "ENSG00000222852")), ]
+
+```
+
+## Design Elements
+* Added table of contents with table of contents side bar for easy access.
+* Added `flatly` theme and `tango` syntax hightlighting for a more professional look
+* Set `df_print` to paged so that I could print bigger dataframes
+* Set `code_folding` to show, so that the viewer can toggle the code on and off to go through the analysis quicker.
 
 ## Discussion
 Why is the dataset of interest to you?
@@ -199,13 +262,14 @@ How many samples in each of the conditions of your dataset?
 * Each condition had 7 samples.
 
 Were there expression values that were not unique for specific genes? How did you handle these?
-
+* There were 3 duplicate genes in the 
 
 Were there expression values that could not be mapped to current HUGO symbols?
 * No, each gene was mapped to a HGNC symbol
 
 
 Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
+* There were two 
 
 
 How did you handle replicates?
@@ -214,3 +278,16 @@ How did you handle replicates?
 
 
 What is the final coverage of your dataset?
+* The final dataset covers ___ genes and 14 samples.
+
+
+
+## Bibliography
+
+Scientific Content:
+
+Packages:
+
+
+R-Markdown:
+* https://bookdown.org/yihui/rmarkdown/html-document.html
