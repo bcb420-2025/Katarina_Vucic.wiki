@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: February 7, 2025 - \
 Estimated Time: 6 hours \
-Time Taken: 14.75 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45 (10), 16:00 - 17:30 (10), 18:45 - 19:45 (10), 22:30 - 01:30 (11)
+Time Taken: 17.25 hours \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45 (10), 16:00 - 17:30 (10), 18:45 - 19:45 (10), 22:30 - 01:30 (11), 02:30 - 06:00 (11)
 
 ---
 
@@ -267,7 +267,6 @@ Were there expression values that were not unique for specific genes? How did yo
 Were there expression values that could not be mapped to current HUGO symbols?
 * No, each gene was mapped to a HGNC symbol
 
-
 Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
 * There were two 
 
@@ -278,16 +277,12 @@ How did you handle replicates?
 
 
 What is the final coverage of your dataset?
-* The final dataset covers ___ genes and 14 samples.
+* The final dataset covers 3690 genes and 14 samples.
 
 
-
-## Bibliography
-
-Scientific Content:
-
-Packages:
-
-
-R-Markdown:
-* https://bookdown.org/yihui/rmarkdown/html-document.html
+TODO:
+* Outlier check
+* Replicate data check
+* Improve discussion
+* Improve figures
+* Fix journal formatting
