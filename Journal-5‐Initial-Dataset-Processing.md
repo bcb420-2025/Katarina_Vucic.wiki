@@ -6,7 +6,13 @@ Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 1
 
 ---
 
-## RMarkdown Tips:
+This Journal entry is a part of the work done for Assignment 1, and is a continuation of [Journal 4-Dataset Selection](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-4%E2%80%90Dataset-Selection). 
+
+Assignment 1 can be found here: [A1_KatarinaVucic.html](https://github.com/bcb420-2025/Katarina_Vucic/blob/main/A1_KatarinaVucic.html).
+
+---
+
+## RMarkdown Tips
 
 Must include:
 * Table of contents
@@ -140,11 +146,12 @@ dim(proj_data)
 
 ✅ There were issues with reading the table because the data is tab-separated. I noticed this by running `?read.table` and saw the seperator default is `sep=""`. Adding `sep="\t" fixed the issue and now the data imports fine!
 
+
 ### Dataset Cleaning and Sample Filtering
 
 It was a little difficult to identify the sample types but I got the samples mapped as best as possible. Additionally I have decided to use data.frames to store my data, as I am more familiar with that syntax.
 
-This dataset has 9000 genes assosciated with it.
+This dataset has ~9000 genes assosciated with it.
 
 `sample_df`:
 * "sample": sample accession number.
@@ -201,7 +208,7 @@ gostres <- gost(query = dup_genes$ensembl_gene_id, organism = "hsapiens")
 head(gostres$result)
 ```
 
-After cleaning, there is only 3 duplicates for one gene name `Y_RNA`. I am currently looking into how to deal with this.
+After removing low counts, there is only 3 duplicates for one gene name `Y_RNA`. I am currently looking into how to deal with this.
 
 I struggled a lot with figuring out how to deal with duplicate genes. Ultimately, I decided to average the duplicates after examining their distribution across samples using a line plot.
 
@@ -244,6 +251,8 @@ filtered_tnbc_data <- filtered_tnbc_data[!(rownames(filtered_tnbc_data) %in% c("
 
 ```
 
+❌ I found that there was also 2 for `Metazoa_SRP`. Originally I did not realize that duplicated() takes the duplicate entries and not the first entry.
+
 ## Outliers
 
 I decided to compare the interquartile ranges of the un-normalized and normalized data. I also looked into the percentage of outliers, but found that the percentages were the same, so I felt this experiment did not make sense and removed it.
@@ -266,17 +275,18 @@ data.frame(rbind(clean_outlier_percent, norm_outlier_percent))
 
 ## Replicates
 
-I looked for duplicated rows and columns of data and found nothing, so there is no replicate data.
+I looked for duplicated rows and columns of data and found nothing.
 
 ## Design Elements
 * Added table of contents with table of contents side bar for easy access.
 * Added `flatly` theme and `tango` syntax hightlighting for a more professional look
 * Set `df_print` to paged so that I could print bigger dataframes
 * Set `code_folding` to show, so that the viewer can toggle the code on and off to go through the analysis quicker.
+* Added title, subtitle, author, and date.
 
 ## Discussion
 Why is the dataset of interest to you?
-
+This area of research is particularly meaningful to me because cancer research was the first field I wanted to enter as a child, and it is still one of the most interesting fields I have done research in. I chose this paper on Triple Negative Breast Cancer in specific because it is a very aggressive subtype with low mortality, meaning there is a lot of recent work done in the field. TNBC is also a primary focus in the lab I am working in, and although it is not my area of research I hear quite a bit about it in journal club. I wanted to choose something outside of the standard tumour sequencing areas, and I thought examining the neutrophils in the blood was an interesting direction I have not heard much about!
 
 What are the control and test conditions of the dataset?
 * Control: Healthy Donor (HD) samples
@@ -286,25 +296,21 @@ How many samples in each of the conditions of your dataset?
 * Each condition had 7 samples.
 
 Were there expression values that were not unique for specific genes? How did you handle these?
-* There were 3 duplicate genes in the 
+* There were 3 duplicate genes for `Y_RNA` and 2 for `Metazoa_SRP`.
+* Analyzed trends and decided to average them.
 
 Were there expression values that could not be mapped to current HUGO symbols?
-* No, each gene was mapped to a HGNC symbol
+* No, each gene was mapped to a HGNC symbol.
 
 Were there any outliers in your dataset? How were they handled in the originating paper? How many outliers were removed?
-* There were two 
-
+* Did not remove any outliers, but applied normalization.
+* Original paper did not even remove low read counts.
 
 How did you handle replicates?
-* First, I filtered out all genes present in less than 7 samples.
-* I only have one gene remaining, `Y_RNA`, so I looked at the distribution of the 
-
+* There were no replicates.
 
 What is the final coverage of your dataset?
 * The final dataset covers 3690 genes and 14 samples.
 
-
-TODO:
-* Improve discussion
-* Improve figures
-* Fix journal formatting
+# References
+See [A1_references.bib](https://github.com/bcb420-2025/Katarina_Vucic/blob/main/A1_references.bib) for a full list of references.
