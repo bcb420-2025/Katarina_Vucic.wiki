@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
-Date: February 7, 2025 - \
+Date: February 7, 2025 - February 11, 2025 \
 Estimated Time: 6 hours \
-Time Taken: 17.25 hours \
-Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45 (10), 16:00 - 17:30 (10), 18:45 - 19:45 (10), 22:30 - 01:30 (11), 02:30 - 06:00 (11)
+Time Taken: 20.25 hours \
+Amount of Time Taken: 15:15 - 15:45 (7), 16:45 - 17:15 (8), 12:30 - 14:15 (9), 16:30 - 19:30 (9), 23:00 - 00:00 (9), 10:15 - 12:45 (10), 16:00 - 17:30 (10), 18:45 - 19:45 (10), 22:30 - 01:30 (11), 02:30 - 06:00 (11), 12:00 - 15:00 (11)
 
 ---
 
@@ -244,6 +244,30 @@ filtered_tnbc_data <- filtered_tnbc_data[!(rownames(filtered_tnbc_data) %in% c("
 
 ```
 
+## Outliers
+
+I decided to compare the interquartile ranges of the un-normalized and normalized data. I also looked into the percentage of outliers, but found that the percentages were the same, so I felt this experiment did not make sense and removed it.
+
+```{r, message=FALSE, warning=FALSE}
+# check if data is within the outlier bounds for each sample
+clean_within_range <- clean_tnbc_data >= clean_lower_bound & clean_tnbc_data <= clean_upper_bound
+
+# sum the count of genes per sample
+clean_outlier_percent <- (dim(clean_tnbc_data)[1] - colSums(clean_within_range)) / dim(clean_tnbc_data)[1]
+
+# check if data is within the outlier bounds for each sample
+norm_within_range <- normalized_tnbc_data >= norm_lower_bound & normalized_tnbc_data <= norm_upper_bound
+
+# sum the count of genes per sample
+norm_outlier_percent <- (dim(normalized_tnbc_data)[1] - colSums(norm_within_range)) / dim(normalized_tnbc_data)[1]
+
+data.frame(rbind(clean_outlier_percent, norm_outlier_percent))
+```
+
+## Replicates
+
+I looked for duplicated rows and columns of data and found nothing, so there is no replicate data.
+
 ## Design Elements
 * Added table of contents with table of contents side bar for easy access.
 * Added `flatly` theme and `tango` syntax hightlighting for a more professional look
@@ -273,7 +297,7 @@ Were there any outliers in your dataset? How were they handled in the originatin
 
 How did you handle replicates?
 * First, I filtered out all genes present in less than 7 samples.
-* I only have one gene remaining, `Y_RNA`, so I looked at the 
+* I only have one gene remaining, `Y_RNA`, so I looked at the distribution of the 
 
 
 What is the final coverage of your dataset?
@@ -281,8 +305,6 @@ What is the final coverage of your dataset?
 
 
 TODO:
-* Outlier check
-* Replicate data check
 * Improve discussion
 * Improve figures
 * Fix journal formatting
