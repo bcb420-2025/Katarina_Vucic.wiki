@@ -14,4 +14,4 @@ Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate studen
 * [Journal 5-Initial Dataset Processing](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-5%E2%80%90Initial-Dataset-Processing)
 
 ### General Resources
-* [Journal 6‐InterPro-Annotation-Sources-Report](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-6%E2%80%90InterPro-Annotation-Sources-Report)
+* [Journal 6‐InterPro‐Annotation‐Sources‐Report](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-6%E2%80%90InterPro%E2%80%90Annotation%E2%80%90Sources%E2%80%90Report)
