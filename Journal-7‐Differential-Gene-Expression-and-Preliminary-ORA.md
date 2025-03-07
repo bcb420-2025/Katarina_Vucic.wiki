@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
 Time Taken: 0.75 hours\
-Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 18:30 (6)
+Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6)
 
 ---
 
@@ -29,6 +29,38 @@ Steps:
 * Check how many pass the thresholded p-value (x < 0.05) and how many pass correction.
 
 
+### Heatmaps
+
+A heatmap is a data graph that translates numbers into a colour scale over many samples and measurements.
+
+Complex Heatmap is the recommendation and is very well documented.
+
+Steps:
+* Load in the data and map rownames to genes and colnames to samples.
+* Select colour scale, typically [blue -> white -> red] for [low -> none (0) -> high] expression.
+* May need to change scale if there are significant outliers in the data.
+* Use row normalization to scale each row and centre them around the mean.
+  * From each value we subtract the mean and divide by the standard deviation of the row.
+  * Check if it is built in.
+* To get a clearer picture, grab genes that only have genes with a p-value < 0.05.
+* Annotate heatmap with sample, patient, tumour, source, etc. categories.
+
+
+### Annotation Sources
+
+There are a lot of sources that try and collate a lot of the smaller databases.
+
+Want to know:
+* Where does the source come from? (primary publications, curated by a consortium, computationally defined)
+* How is it released and how often is it released?
+* Is it versioned?
+
+GMT File Format:
+* File format defined by the GSEA tool, each row represents a pathway or gene set.
+* Format is pathway name, pathway description, tab-delimited list of genes associated with this pathway.
+* A lot of enrichment analysis tools can take this format as input.
+
+
 ## Notebook
 
 ### Setting Up the RMarkdown Notebook
@@ -48,6 +80,14 @@ docker run -e PASSWORD=bcb420 --rm \
 
 | Day  | Time | Task | Status |
 | ------------- | ------------- | ------------- | ------------- |
-| March 3 | 10:15 - 11:00 | watched lectures relevant to the assignment | ✅ 
-| March 6 | 17:30 - 18:00 | set up A2 document  | ✅ 
-| March 6 | 18:00 - 19:30 | finished lectures relevant to the assignemnt  | 📝 
+| March 3 | 10:15 - 11:00 | watched differential expression lecture | ✅ |
+| March 6 | 17:30 - 18:15 | set up A2 document  | ✅ |
+|  | 18:15 - 18:35 | watched heatmap lecture | ✅ |
+|  | 18:35 - 18:50 | watched annotation sets lecture | ✅ |
+| March _ |  | generate MDS plots and decide on factors for model |  |
+| March _ |  | calculate differential expression (1) | |
+| March _ |  | perform multiple hypothesis testing (2) | |
+| March _ |  | show DE genes using MA or Volcano plot (3) | |
+| March _ |  | identify genes of interest (3) | |
+| March _ |  | visualize with a heatmap (4) | |
+| March _ |  | watched intro to ORA lecture | |
