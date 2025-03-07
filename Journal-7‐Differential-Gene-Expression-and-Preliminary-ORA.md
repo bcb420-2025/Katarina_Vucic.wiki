@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
-Time Taken: 0.75 hours\
-Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6)
+Time Taken: 4.75 hours\
+Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7)
 
 ---
 
@@ -73,8 +73,20 @@ docker run -e PASSWORD=bcb420 --rm \
   risserlin/bcb420-base-image:winter2025-arm64
 ```
 
+### Data Import
 
+I had to go back to A1 and modify it to add a line to save the file as a CSV. I need to determine how the data should be handed in for this assignment. Currently, I see two possibilities:
+1. We are allowed to upload the normalized dataset with our notebook (please please please).
+2. Our notebooks should be run concurrently (A1 , A2) so the output should be produced in A1. If this is the case, then I will need to modify A1 and push it.
 
+For now, I will assume 1 until I get a response on the discussion board.
+
+### MDS Plots
+
+I plotted by disease state, which shows good separation! However, the authors did not include a lot of data that I would like to use here. Specifically, they did not supply information on the tumour stage or the amount of chemotherapy the sample has received, all factors that they mention in their paper. I will continue searching for them, but since I scrounged the code and GEO Sample, Project, and SRA run to no-avail, I will continue on for now with only disease state.
+
+### Differential Expression
+I have run into another problem... only 572 genes pass differential expression with a p-value > 0.05, but only 2 of them pass FDR correction. This is very concerning, will have to look into this later.
 
 ## Task Tracker
 
@@ -84,8 +96,8 @@ docker run -e PASSWORD=bcb420 --rm \
 | March 6 | 17:30 - 18:15 | set up A2 document  | ✅ |
 |  | 18:15 - 18:35 | watched heatmap lecture | ✅ |
 |  | 18:35 - 18:50 | watched annotation sets lecture | ✅ |
-| March _ |  | generate MDS plots and decide on factors for model |  |
-| March _ |  | calculate differential expression (1) | |
+| March 7 | 13:00 - 14:00 | generate MDS plots and decide on factors for model | ✅ |
+|  | 14:00 - 15:30 | calculate differential expression (1) | |
 | March _ |  | perform multiple hypothesis testing (2) | |
 | March _ |  | show DE genes using MA or Volcano plot (3) | |
 | March _ |  | identify genes of interest (3) | |
