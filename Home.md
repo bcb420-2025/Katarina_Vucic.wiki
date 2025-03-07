@@ -15,3 +15,6 @@ Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate studen
 
 ### General Resources
 * [Journal 6‐InterPro‐Annotation‐Sources‐Report](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-6%E2%80%90InterPro%E2%80%90Annotation%E2%80%90Sources%E2%80%90Report)
+
+### A2: Differential Gene Expression and Preliminary ORA
+* [Journal 7‐Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-7%E2%80%90Differential-Gene-Expression-and-Preliminary-ORA)
