@@ -1,7 +1,7 @@
 Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
-Time Taken: 4.75 hours\
+Time Taken: 10.25 hours\
 Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 16:30 (9)
 
 ---
@@ -60,6 +60,48 @@ GMT File Format:
 * Format is pathway name, pathway description, tab-delimited list of genes associated with this pathway.
 * A lot of enrichment analysis tools can take this format as input.
 
+### Over-Representation Analysis / Gene Enrichment Analysis
+
+We start with a gene list and set of pathways and are looking for if any of the gene lists are statistically over-represented in our set of genes. We need a way to associate a statistic with the above question and a way to correct for the multiple hypothesis that we are going to be asking.
+
+<img width="513" alt="Screenshot 2025-03-09 at 4 59 40 PM" src="https://github.com/user-attachments/assets/55c1ee98-19e1-4d82-aaac-47d01a17bc49" />
+
+Thresholded lists are arbitrary, but they are our strongest signals so they are the best places to start.
+
+Options:
+* thresholded list (genes with p-val < threshold)
+  * are there any gene sets or pathways that are enriched/over-represented or depleted/under-represented
+  * uses statistics like fisher exact test, hypergeometric test to assess
+  * tools: David, **gprofiler**, EnrichR, GREAT
+* non-thresholded list (ranked gene list) 
+  * are there any gene sets or pathways that are ranked surprisingly high or low in my ranked list
+  * uses statistics like KS test, linear models
+  * tools: GSEA, **GSVA**, **fGSEA**
+
+Cons of Thresholded Lists:
+* no set value is good for thresholds - p-value < 0.05 is acceptable
+* weak signals are ignored
+* may get different results at different thresholds
+
+Pros of Thresholded Lists:
+* easy and fast
+* lots of tools
+
+<img width="498" alt="Screenshot 2025-03-09 at 5 17 40 PM" src="https://github.com/user-attachments/assets/83510406-00d5-4b66-b7ca-852931a3e20f" />
+
+Fisher's Exact Test
+* null hypothesis: list is a random sample from population
+* alternative hypothesis: more target genes than expected in my list
+
+<img width="474" alt="Screenshot 2025-03-09 at 5 22 54 PM" src="https://github.com/user-attachments/assets/66449497-8466-4339-8249-f3db347fa500" />
+
+Non-thresholded list:
+* should have direction - strength of association and its direction (up or down)
+* create a rank using the log10 of the p-value and multiply it by the fold change
+
+Thresholded list:
+* do not need to look at those that only pass correction, especially if your gene set is not strong
+* can specify ordering in gprofiler
 
 ## Notebook
 
@@ -108,7 +150,9 @@ Sources:
 | |  | identify genes of interest (3) | ✅ |
 | March 9 | 12:30 - 13:30 | visualize with a heatmap (4) | ✅ |
 |  | 15:00 - 16:30 | clean up differentially expressed code | ✅ |
-|  | 16:30 -  | watched intro to ORA lecture | 📝 |
-| March _ |  | watched intro to ORA lecture | |
+|  | 16:30 - 17:45 | watched intro to ORA lecture | ✅  |
+| March _ |  | create thresholded set | |
+| March _ |  | run gprofiler (1-3) | |
+| March _ |  | run together and separately (4) | |
 | March _ |  | fix written content | |
 | March _ |  | citations | |
