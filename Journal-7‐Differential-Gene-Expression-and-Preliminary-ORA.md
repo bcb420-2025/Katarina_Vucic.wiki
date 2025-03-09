@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
 Time Taken: 4.75 hours\
-Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7)
+Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 16:30 (9)
 
 ---
 
@@ -86,7 +86,12 @@ For now, I will assume 1 until I get a response on the discussion board.
 I plotted by disease state, which shows good separation! However, the authors did not include a lot of data that I would like to use here. Specifically, they did not supply information on the tumour stage or the amount of chemotherapy the sample has received, all factors that they mention in their paper. I will continue searching for them, but since I scrounged the code and GEO Sample, Project, and SRA run to no-avail, I will continue on for now with only disease state.
 
 ### Differential Expression
-I have run into another problem... only 572 genes pass differential expression with a p-value > 0.05, but only 2 of them pass FDR correction. This is very concerning, will have to look into this later.
+I have run into another problem... only 572 genes pass differential expression with a p-value > 0.05, but only 2 of them pass FDR correction with 0.05. This is very concerning, will have to look into this later.
+
+### Multiple Hypothesis Correction
+After reading several papers and discussion forums, I have decided to go with a FDR cutoff of 0.1. This means that there are 13 genes of interest now. The general consensus in the scientific discovery community is that an FDR value < 0.1 is acceptable in the case of exploratory studies, where we are prioritizing discovery over stringent control of false positives (https://www.statsig.com/blog/understanding-significance-levels-a-key-to-accurate-data-analysis, https://groups.google.com/g/trinityrnaseq-users/c/T9VBfIAMbjU?pli=1). Other packages also make use of this cutoff, for example, the standard FDR cutoff in DeSeq2 is 0.1 (https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf).
+
+Sources:
 
 ## Task Tracker
 
@@ -97,9 +102,13 @@ I have run into another problem... only 572 genes pass differential expression w
 |  | 18:15 - 18:35 | watched heatmap lecture | ✅ |
 |  | 18:35 - 18:50 | watched annotation sets lecture | ✅ |
 | March 7 | 13:00 - 14:00 | generate MDS plots and decide on factors for model | ✅ |
-|  | 14:00 - 15:30 | calculate differential expression (1) | |
-| March _ |  | perform multiple hypothesis testing (2) | |
-| March _ |  | show DE genes using MA or Volcano plot (3) | |
-| March _ |  | identify genes of interest (3) | |
-| March _ |  | visualize with a heatmap (4) | |
+|  | 14:00 - 15:30 | calculate differential expression (1) | ✅ |
+| March 8 | 13:00 - 14:00 | perform multiple hypothesis testing (2) | ✅ |
+|  |  | show DE genes using MA or Volcano plot (3) | ✅ |
+| |  | identify genes of interest (3) | ✅ |
+| March 9 | 12:30 - 13:30 | visualize with a heatmap (4) | ✅ |
+|  | 15:00 - 16:30 | clean up differentially expressed code | ✅ |
+|  | 16:30 -  | watched intro to ORA lecture | 📝 |
 | March _ |  | watched intro to ORA lecture | |
+| March _ |  | fix written content | |
+| March _ |  | citations | |
