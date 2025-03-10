@@ -2,7 +2,7 @@ Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
 Time Taken: 15.5 hours \
-Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 17:45 (9), 18:30 - 20:00 (9), 21:30 - 23:00, 00:00 - 01:00 (10), 10:30 - 11:30 (10)
+Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 17:45 (9), 18:30 - 20:00 (9), 21:30 - 23:00, 00:00 - 01:00 (10), 10:30 - 11:30 (10), 12:00 - 14:00 (10)
 
 ---
 
@@ -154,7 +154,10 @@ The significantly enriched pathways for down-regulated genes are:
 * cellular response to chemokine	
 * gene expression
 
-
+Appearance:
+* I am using kable for my tables now, so that I can get figure captions in there.
+* I had to change my theme to `default` so that the figure captions are readable (darker font color)
+* 
 
 
 ## Task Tracker
@@ -179,7 +182,8 @@ The significantly enriched pathways for down-regulated genes are:
 | | 21:30 - 23:00 | interpret ORA analysis | ✅ |
 | March 10 | 00:00 - 01:00 | general formatting cleanup | ✅ |
 | | 10:30 - 11:30 | fix written content | ✅ |
-| March _ |  | draw conclusions from paper | |
-| March _ |  | fix figures and overall design from feedback | |
+| | 12:00 - 13:00 | draw conclusions from paper | ✅ |
+| | 13:00 - 14:00 | fix tables from feedback | ✅ |
+| |  | fix figures and overall design from feedback | |
 | March _ |  | citations and bibliography | |
 | March _ |  | submission on quuercus, add link to github home page and student wiki | |
