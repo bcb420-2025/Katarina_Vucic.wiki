@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
-Time Taken: 10.25 hours\
-Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 16:30 (9)
+Time Taken: 13 hours\
+Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 17:45 (9), 18:30 - 20:00 (9)
 
 ---
 
@@ -133,6 +133,28 @@ I have run into another problem... only 572 genes pass differential expression w
 ### Multiple Hypothesis Correction
 After reading several papers and discussion forums, I have decided to go with a FDR cutoff of 0.1. This means that there are 13 genes of interest now. The general consensus in the scientific discovery community is that an FDR value < 0.1 is acceptable in the case of exploratory studies, where we are prioritizing discovery over stringent control of false positives (https://www.statsig.com/blog/understanding-significance-levels-a-key-to-accurate-data-analysis, https://groups.google.com/g/trinityrnaseq-users/c/T9VBfIAMbjU?pli=1). Other packages also make use of this cutoff, for example, the standard FDR cutoff in DeSeq2 is 0.1 (https://bioconductor.org/packages/release/bioc/manuals/DESeq2/man/DESeq2.pdf).
 
+### ORA
+
+The significantly enriched pathways for up-regulated genes are: 
+* defense response to fungus
+* response to fungus
+* positive regulation of blood coagulation
+* positive regulation of hemostasis
+* positive regulation of coagulation
+
+The significantly enriched pathways for down-regulated genes are: 
+* macromolecule metabolic process	
+* mitochondrial translation	
+* mitochondrial gene expression	
+* eosinophil migration	
+* chemokine-mediated signaling pathway
+* eosinophil chemotaxis	
+* macromolecule biosynthetic process	
+* response to chemokine	
+* cellular response to chemokine	
+* gene expression
+
+
 Sources:
 
 ## Task Tracker
@@ -141,18 +163,20 @@ Sources:
 | ------------- | ------------- | ------------- | ------------- |
 | March 3 | 10:15 - 11:00 | watched differential expression lecture | ✅ |
 | March 6 | 17:30 - 18:15 | set up A2 document  | ✅ |
-|  | 18:15 - 18:35 | watched heatmap lecture | ✅ |
-|  | 18:35 - 18:50 | watched annotation sets lecture | ✅ |
+| | 18:15 - 18:35 | watched heatmap lecture | ✅ |
+| | 18:35 - 18:50 | watched annotation sets lecture | ✅ |
 | March 7 | 13:00 - 14:00 | generate MDS plots and decide on factors for model | ✅ |
-|  | 14:00 - 15:30 | calculate differential expression (1) | ✅ |
+| | 14:00 - 15:30 | calculate differential expression (1) | ✅ |
 | March 8 | 13:00 - 14:00 | perform multiple hypothesis testing (2) | ✅ |
-|  |  | show DE genes using MA or Volcano plot (3) | ✅ |
-| |  | identify genes of interest (3) | ✅ |
+| | 21:00 - 21:45 | show DE genes using MA or Volcano plot (3) | ✅ |
+| | 21:45 - 22:00 | identify genes of interest (3) | ✅ |
 | March 9 | 12:30 - 13:30 | visualize with a heatmap (4) | ✅ |
-|  | 15:00 - 16:30 | clean up differentially expressed code | ✅ |
-|  | 16:30 - 17:45 | watched intro to ORA lecture | ✅  |
-| March _ |  | create thresholded set | |
-| March _ |  | run gprofiler (1-3) | |
-| March _ |  | run together and separately (4) | |
+| | 15:00 - 16:30 | clean up differentially expressed code | ✅ |
+| | 16:30 - 17:45 | watched intro to ORA lecture | ✅ |
+| | 18:30 - 19:00 | create thresholded set | ✅ |
+| | 19:00 - 19:45 | run gprofiler (1-3) | ✅ |
+| | 19:45 - 20:00 | run together and separately (4) | ✅ |
+| March _ |  | interpret ORA analysis | |
 | March _ |  | fix written content | |
+| March _ |  | fix figures and overall desgin | |
 | March _ |  | citations | |
