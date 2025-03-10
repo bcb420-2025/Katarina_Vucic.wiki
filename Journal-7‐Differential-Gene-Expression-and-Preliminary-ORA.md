@@ -1,8 +1,8 @@
 Name: Katarina Vucic \
 Date: March 3
 Estimated Time: 15 hours\
-Time Taken: 13 hours\
-Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 17:45 (9), 18:30 - 20:00 (9)
+Time Taken: 15.5 hours \
+Amount of Time Taken: 10:15 - 11:00 (3), 17:30 - 19:00 (6), 13:00 - 15:30 (7), 13:00 - 14:00 (8), 21:00 - 22:00 (8), 12:30 - 14:00 (9), 15:00 - 17:45 (9), 18:30 - 20:00 (9), 21:30 - 23:00, 00:00 - 01:00 (10)
 
 ---
 
@@ -155,7 +155,7 @@ The significantly enriched pathways for down-regulated genes are:
 * gene expression
 
 
-Sources:
+
 
 ## Task Tracker
 
@@ -176,7 +176,9 @@ Sources:
 | | 18:30 - 19:00 | create thresholded set | ✅ |
 | | 19:00 - 19:45 | run gprofiler (1-3) | ✅ |
 | | 19:45 - 20:00 | run together and separately (4) | ✅ |
-| March _ |  | interpret ORA analysis | |
+| | 21:30 - 23:00 | interpret ORA analysis | ✅ |
+| March 10 | 00:00 - 01:00 | general formatting cleanup | ✅ |
+| March _ |  | draw conclusions from paper | |
 | March _ |  | fix written content | |
 | March _ |  | fix figures and overall desgin | |
 | March _ |  | citations | |
