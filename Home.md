@@ -18,3 +18,4 @@ Hi there! My name is Katarina Vucic, and I am a fourth-year undergraduate studen
 
 ### General Resources
 * [Journal 6‐InterPro‐Annotation‐Sources‐Report](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-6%E2%80%90InterPro%E2%80%90Annotation%E2%80%90Sources%E2%80%90Report)
+* [Journal 8‐G:Profiler](https://github.com/bcb420-2025/Katarina_Vucic/wiki/Journal-8%E2%80%90G:Profiler)
