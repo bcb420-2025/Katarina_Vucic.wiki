@@ -30,7 +30,7 @@ When we limit between 2-200 genes, we lose a lot of the general gene groups and 
 
 The 4 ovarian cancer expression subtypes are:
 * Mesenchymal: Excessive myofibroblast infiltration, epithelial–mesenchymal gene expression signature, desmoplasia poor survival, and primary treatment failure (Leong et al., 2015, Chen et al., 2018).
-* Immunoreactive: High intratumoural T-cell infiltration, chemokine expression, generally favorable prognosis (Leong et al., 2015, Chen et al., 2018).
+* Immunoreactive: Infiltration of immune cells, high intratumoural T-cell infiltration, chemokine expression, generally favorable prognosis (Leong et al., 2015, Chen et al., 2018).
 * Differentiated: Intermediate outcome, shares gene expression features with serous borderline tumours (Leong et al., 2015).
 * Proliferative: Low differentiation marker expression, limited inflammation, poor prognosis, activation of oncogenic and stem cell pathways (MYCN, LIN28B, HMGA2), and Let-7 microRNA repression (Leong et al., 2015).
 
