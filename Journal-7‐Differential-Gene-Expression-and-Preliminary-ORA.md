@@ -190,6 +190,6 @@ The significantly enriched pathways for down-regulated genes are:
 | | 18:15 - 19:45 | improve overall design from feedback | ✅ |
 | | 19:45 - 20:15 | quercus submission, run docker, add link to github wiki | ✅ |
 
-# References
+## References
 
 See [A2_references.bib](https://github.com/bcb420-2025/Katarina_Vucic/blob/main/A2_references.bib) for a full list of references.
