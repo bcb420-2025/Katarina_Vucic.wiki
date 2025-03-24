@@ -1,9 +1,11 @@
+---
 
 Name: Katarina Vucic \
 Date: March 24, 2025 - March _, 2025
 Estimated Time: 20 hours\
 Time Taken: _ hours \
 Amount of Time Taken: 18:00 - 
+
 ---
 
 This Journal entry is a part of the work done for Assignment 3.
