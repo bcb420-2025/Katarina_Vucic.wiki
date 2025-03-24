@@ -36,6 +36,16 @@ docker run -e PASSWORD=bcb420 --rm \
 | Day  | Time | Task | Status |
 | ------------- | ------------- | ------------- | ------------- |
 | March 24 | 18:00 - 11:00 | project and journal setup | 📝 |
+| March _ | __:__ - __:__ | make GSEA lecture notes | _ |
+| March _ | __:__ - __:__ | make cytoscape lecture notes | _ |
+| March _ | __:__ - __:__ | make enrichment maps lecture notes | _ |
+| March _ | __:__ - __:__ | make cytoscape automation lecture notes | _ |
+| March _ | __:__ - __:__ | add A1 and A2 background | _ |
+| March _ | __:__ - __:__ | conduct non-threshold gene set enrichment analysis (1) | _ |
+| March _ | __:__ - __:__ | summarize enrichment results (2) | _ |
+| March _ | __:__ - __:__ | summarize enrichment results (2) | _ |
+| March _ | __:__ - __:__ | summarize enrichment results (2) | _ |
+| March _ | __:__ - __:__ | summarize enrichment results (2) | _ |
 | March _ | __:__ - __:__ | _ | _ |
 | March _ | __:__ - __:__ | general formatting cleanup | _ |
 | March _ | __:__ - __:__ | fix written content | _ ||
