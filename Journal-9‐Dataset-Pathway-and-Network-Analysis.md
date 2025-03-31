@@ -126,6 +126,70 @@ I am trying to embed the index.html file generated, but the output directory nam
 
 I am having a lot of issues with Cytoscape, specifically with installing the AutoAnnotate package that is severely outdated and will not download on any Mac with security handling... once security handling is bypassed the actual jar file won't even load. Not sure how I am going to work this one out but will have to look into workarounds or other annotation methods.
 
+Update: I managed to manually install AutoAnnotate and the other enrichment packaged.
+
+I set up a network with these parameters.
+
+<img width="1440" alt="Screenshot 2025-03-30 at 7 17 40 PM" src="https://github.com/user-attachments/assets/a8863ec1-87b4-443d-b1d7-a1088086a056" />
+
+Network Analyzer Results:
+* Number of nodes: 114  
+* Number of edges: 1205  
+* Avg. number of neighbors:   40.561  
+* Network diameter:   4  
+* Network radius:   2  
+* Characteristic path length:    1.314  
+* Clustering coefficient:    0.975  
+* Network density:    0.724  
+* Network heterogeneity:    0.368  
+* Network centralization:    0.156  
+* Connected components:  30  
+* Analysis time (sec):    0.076  
+
+Next, I used the Filter panel to filter for nodes with NES score > 0.
+
+<img width="473" alt="Screenshot 2025-03-31 at 2 04 36 PM" src="https://github.com/user-attachments/assets/4ecab82d-052b-4ef3-8aad-58c824d62f84" />
+
+After removing nodes with NES score > 0, we have:
+* Number of nodes:  58  
+* Number of edges: 1156  
+* Avg. number of neighbors:   40.561  
+* Network diameter:   4  
+* Network radius:   2  
+* Characteristic path length:    1.314  
+* Clustering coefficient:    0.975  
+* Network density:    0.724  
+* Network heterogeneity:    0.368  
+* Network centralization:    0.156  
+* Connected components:   2  
+* Analysis time (sec):    0.008  
+
+Trying to use Auto Annotate buts its not applying changes... and now my Cytoscape is malfunctioning and not showing system text AHHHH. This application is very frustrating to use. Highlights the need for an easy Enrichment Map package in R.
+
+Now, apply Layout > Bundle Edges > All Nodes and Edges with the following inputs:
+
+<img width="1440" alt="Screenshot 2025-03-31 at 3 51 56 PM" src="https://github.com/user-attachments/assets/01e88c6e-5fe5-47f8-8b69-825136a1b39b" />
+
+Next, applyLayout > Settings... > Default Spring Length to 150 for Biogenesis and Mitochondrial Translation termination groups and 350 for SRP Protein Decay Synthesis Group.
+
+Now, go into Style and make the following changes:
+* Label Position: 
+  * Node Anchor Points: South
+  * Label Anchor Points: North
+* Label Transparency: 200
+* Label Font Size: 36
+
+YAY enrichment map complete!
+
+![TNBC_vs_Healthy GseaPreranked](https://github.com/user-attachments/assets/b69762b2-643f-407d-8318-4289f7d370c1)
+
+And thematic map also complete!
+
+![TNBC_vs_Healthy_Summary_Network](https://github.com/user-attachments/assets/e820def6-1036-4c8e-ab2d-16a3b731be3f)
+
+Cytoscape was very hard to use and crashed several times when I was running it, including in the video recording I took for a tutorial on how I designed my graph. This was very upsetting because several times my work was lost.
+
+
 ## Task Tracker
 
 | Day  | Time | Task | Status |
@@ -135,10 +199,13 @@ I am having a lot of issues with Cytoscape, specifically with installing the Aut
 | | 18:15 - 19:00 | make cytoscape lecture notes | ✅ |
 | March 25 | 19:30 - 20:30 | add A1 and A2 background and report structure | ✅ |
 | March 27 | 19:00 - 20:00 | make enrichment maps lecture notes | ✅ |
+| March 28 | 16:00 - 18:00 | conduct non-threshold gene set enrichment analysis (1) | |
 | March 30 | 17:00 - 18:30 | conduct non-threshold gene set enrichment analysis (1) | ✅ |
 | | 18:30 - 19:30 | make cytoscape automation lecture notes | ✅  |
-| | 19:30 - 20:30 | create an enrichment map (1) | 📝  |
-| March _ | __:__ - __:__ | summarize enrichment results (2) |  |
+| | 19:30 - 20:30 | create an enrichment map (1) | |
+| March 31 | 13:30 - 16:30 | create an enrichment map (1) | |
+| | 13:30 - 19:30 | create an enrichment map (1) | ✅  |
+| | 21:30 - __:__ | summarize enrichment results (2) |  |
 | March _ | __:__ - __:__ | compare enrichment results to A2 (3) |  |
 | March _ | __:__ - __:__ | create an enrichment map (1) |  |
 | March _ | __:__ - __:__ | annotate your network (2) |  |
