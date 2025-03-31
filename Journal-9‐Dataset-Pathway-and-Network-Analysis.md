@@ -3,8 +3,8 @@
 Name: Katarina Vucic \
 Date: March 24, 2025 - March _, 2025
 Estimated Time: 20 hours\
-Time Taken: 2 hours \
-Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25)
+Time Taken: 9.5 hours \
+Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25), 19:00 - 20:00 (27), 16:00 - 18:00 (28), 13:00 - 14:00 (30), 17:00 - 20:30 (30)
 
 ---
 
@@ -106,6 +106,25 @@ docker run -e PASSWORD=bcb420 --rm \
   risserlin/bcb420-base-image:winter2025-arm64
 ```
 
+### Running GSEA
+
+So I decided to be ambitious and do GSEA in R, unfortunately I have been struggling with this for days now. I tried fgsea from lecture, but ran into an issue installing it from Bioconductor because my C++ version is too low. Then I tried GVSA (also mentioned in lecture), but then found out it only works for single-samples. 
+
+Now, I want to try the version from the [tutorial](https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/run-gsea-from-within-r.html) attached in Quercus, but our assignment is supposed to run in the bcb420 docker which does not contain this jar file so now I am even more confused.
+
+Update: the BCB420 docker has GSEA installed and i never realized! 
+
+Update again: I got it working!!
+
+### Analyzing GSEA Results
+
+I found this section on the GSEA website for [Interpreting GSEA Results](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html?_Interpreting_GSEA_Results), so I will use this to help me out.
+
+I am trying to embed the index.html file generated, but the output directory name keeps changing even though i specified it. I will just embed the first one I ran for now and figure this out later.
+
+### Cytoscape
+
+I am having a lot of issues with Cytoscape, specifically with installing the AutoAnnotate package that is severely outdated and will not download on any Mac with security handling... once security handling is bypassed the actual jar file won't even load. Not sure how I am going to work this one out but will have to look into workarounds or other annotation methods.
 
 ## Task Tracker
 
@@ -115,11 +134,12 @@ docker run -e PASSWORD=bcb420 --rm \
 | | 17:15 - 18:15 | make GSEA lecture notes | ✅ |
 | | 18:15 - 19:00 | make cytoscape lecture notes | ✅ |
 | March 25 | 19:30 - 20:30 | add A1 and A2 background and report structure | ✅ |
-| March _ | __:__ - __:__ | conduct non-threshold gene set enrichment analysis (1) |  |
+| March 27 | 19:00 - 20:00 | make enrichment maps lecture notes | ✅ |
+| March 30 | 17:00 - 18:30 | conduct non-threshold gene set enrichment analysis (1) | ✅ |
+| | 18:30 - 19:30 | make cytoscape automation lecture notes | ✅  |
+| | 19:30 - 20:30 | create an enrichment map (1) | 📝  |
 | March _ | __:__ - __:__ | summarize enrichment results (2) |  |
 | March _ | __:__ - __:__ | compare enrichment results to A2 (3) |  |
-| March _ | __:__ - __:__ | make enrichment maps lecture notes |  |
-| March _ | __:__ - __:__ | make cytoscape automation lecture notes |  |
 | March _ | __:__ - __:__ | create an enrichment map (1) |  |
 | March _ | __:__ - __:__ | annotate your network (2) |  |
 | March _ | __:__ - __:__ | make a publication ready figure (3) |  |
