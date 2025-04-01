@@ -79,7 +79,7 @@ Network Basics:
 * analysis: topological properties, hubs and subnetworks, classify, cluster, diffuse, over-representation
 * visualization: data overlays, layouts, exploratory analysis, context and interpretation
 
-Mising in Networks:
+Missing in Networks:
 * dynamics like wave or loops
 * details like atomic structures
 * context like cell type
@@ -146,11 +146,11 @@ Network Analyzer Results:
 * Connected components:  30  
 * Analysis time (sec):    0.076  
 
-Next, I used the Filter panel to filter for nodes with NES score > 0.
+Next, I used the Filter panel to filter for nodes with NES score > 0, and hide these results.
 
 <img width="473" alt="Screenshot 2025-03-31 at 2 04 36 PM" src="https://github.com/user-attachments/assets/4ecab82d-052b-4ef3-8aad-58c824d62f84" />
 
-After removing nodes with NES score > 0, we have:
+When removing nodes with NES score > 0, we have:
 * Number of nodes:  58  
 * Number of edges: 1156  
 * Avg. number of neighbors:   40.561  
@@ -164,12 +164,6 @@ After removing nodes with NES score > 0, we have:
 * Connected components:   2  
 * Analysis time (sec):    0.008  
 
-Trying to use Auto Annotate buts its not applying changes... and now my Cytoscape is malfunctioning and not showing system text AHHHH. This application is very frustrating to use. Highlights the need for an easy Enrichment Map package in R.
-
-Now, apply Layout > Bundle Edges > All Nodes and Edges with the following inputs:
-
-<img width="1440" alt="Screenshot 2025-03-31 at 3 51 56 PM" src="https://github.com/user-attachments/assets/01e88c6e-5fe5-47f8-8b69-825136a1b39b" />
-
 Next, applyLayout > Settings... > Default Spring Length to 150 for Biogenesis and Mitochondrial Translation termination groups and 350 for SRP Protein Decay Synthesis Group.
 
 Now, go into Style and make the following changes:
@@ -178,6 +172,10 @@ Now, go into Style and make the following changes:
   * Label Anchor Points: North
 * Label Transparency: 200
 * Label Font Size: 36
+* Label Background Shape: Rectangle
+* Label Background Color: Pink
+
+Manually adjust the nodes so that no text overlaps. 
 
 YAY enrichment map complete!
 
@@ -187,7 +185,7 @@ And thematic map also complete!
 
 ![TNBC_vs_Healthy_Summary_Network](https://github.com/user-attachments/assets/e820def6-1036-4c8e-ab2d-16a3b731be3f)
 
-Cytoscape was very hard to use and crashed several times when I was running it, including in the video recording I took for a tutorial on how I designed my graph. This was very upsetting because several times my work was lost.
+Cytoscape was very hard to use and crashed several times when I was running it, including in the video recording I took for a tutorial on how I designed my graph. This application is very frustrating to use, and highlights the need for an easy Enrichment Map package in R. This was very upsetting because several times my work was lost, resulting in wayyyyy too much time being spent on making a simple graph.
 
 
 ## Task Tracker
@@ -203,14 +201,13 @@ Cytoscape was very hard to use and crashed several times when I was running it, 
 | March 30 | 17:00 - 18:30 | conduct non-threshold gene set enrichment analysis (1) | ✅ |
 | | 18:30 - 19:30 | make cytoscape automation lecture notes | ✅  |
 | | 19:30 - 20:30 | create an enrichment map (1) | |
-| March 31 | 13:30 - 16:30 | create an enrichment map (1) | |
-| | 13:30 - 19:30 | create an enrichment map (1) | ✅  |
-| | 21:30 - __:__ | summarize enrichment results (2) |  |
+| March 31 | 13:30 - 14:30 | create an enrichment map (1) | ✅ |
+| | 14:30 - 16:30 | annotate your network (2) | ✅  |
+| | 17:30 - 19:30 | make a publication ready figure (3) | ✅  |
+| | 19:30 - 20:00 | collpase your network to a theme network (4) | ✅  |
+| | 21:30 - 00:30 | write up enrichment section | ✅  |
+| |  | summarize enrichment results (2) |  |
 | March _ | __:__ - __:__ | compare enrichment results to A2 (3) |  |
-| March _ | __:__ - __:__ | create an enrichment map (1) |  |
-| March _ | __:__ - __:__ | annotate your network (2) |  |
-| March _ | __:__ - __:__ | make a publication ready figure (3) |  |
-| March _ | __:__ - __:__ | collpase your network to a theme network (4) |  |
 | March _ | __:__ - __:__ | interpret with original paper and A2 results (1) |  |
 | March _ | __:__ - __:__ | look for evidence in publications (2) |  |
 | March _ | __:__ - __:__ | add additional interpretation (1/2/3) |  |
