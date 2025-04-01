@@ -3,8 +3,8 @@
 Name: Katarina Vucic \
 Date: March 24, 2025 - March _, 2025
 Estimated Time: 20 hours\
-Time Taken: 9.5 hours \
-Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25), 19:00 - 20:00 (27), 16:00 - 18:00 (28), 13:00 - 14:00 (30), 17:00 - 20:30 (30)
+Time Taken: 19.5 hours \
+Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25), 19:00 - 20:00 (27), 16:00 - 18:00 (28), 13:00 - 14:00 (30), 17:00 - 20:30 (30), 14:30 - 16:30 (31), 17:30 - 19:30 (31), 21:30 - 00:30 (31), 13:00 - 14:30 (1)
 
 ---
 
@@ -185,8 +185,15 @@ And thematic map also complete!
 
 ![TNBC_vs_Healthy_Summary_Network](https://github.com/user-attachments/assets/e820def6-1036-4c8e-ab2d-16a3b731be3f)
 
-Cytoscape was very hard to use and crashed several times when I was running it, including in the video recording I took for a tutorial on how I designed my graph. This application is very frustrating to use, and highlights the need for an easy Enrichment Map package in R. This was very upsetting because several times my work was lost, resulting in wayyyyy too much time being spent on making a simple graph.
+Cytoscape was very hard to use and crashed several times when I was running it, including in the video recording I took for a tutorial on how I designed my graph. This application is very frustrating to use, and highlights the need for an easy Enrichment Map package in R. This was very upsetting because several times my work was lost, resulting in wayyyyy too much time being spent on making a simple graph. Here is the [video](https://drive.google.com/file/d/1I99DGEaaILFUarOYFKvtK1q-scXbUTrK/view?usp=sharing) I took for my final run, after several experiments, and it crashed from 6:10 - 8:10.
 
+Update: I just realized that I was looking at not enriched genes instead of enriched genes. I will have to start entirely over now.
+
+#### Full Enrichment Map
+
+I am now taking inspiration from [exercise 3](https://baderlab.github.io/CBW_Pathways_2024/gsea_mod3.html#exercise-3---autoannotate-the-network) to make the full network. The manual tweaking is very tedious, and this is taking me quite a while to complete.
+
+Update: my Cytoscape fully crashed and all of this work is gone. I am really unsure of what to do right now, because Cytoscape has been consuming so much of my time. The video is [here](https://drive.google.com/file/d/1JHdICNFH7UYucJbIXZIHT54buT_dbxei/view?usp=drive_link).
 
 ## Task Tracker
 
@@ -206,6 +213,7 @@ Cytoscape was very hard to use and crashed several times when I was running it, 
 | | 17:30 - 19:30 | make a publication ready figure (3) | ✅  |
 | | 19:30 - 20:00 | collpase your network to a theme network (4) | ✅  |
 | | 21:30 - 00:30 | write up enrichment section | ✅  |
+| April 1 | 13:00 - 14:30 | create an enrichment map (1) | 📝  |
 | |  | summarize enrichment results (2) |  |
 | March _ | __:__ - __:__ | compare enrichment results to A2 (3) |  |
 | March _ | __:__ - __:__ | interpret with original paper and A2 results (1) |  |
