@@ -195,6 +195,10 @@ I am now taking inspiration from [exercise 3](https://baderlab.github.io/CBW_Pat
 
 Update: my Cytoscape fully crashed and all of this work is gone. I am really unsure of what to do right now, because Cytoscape has been consuming so much of my time. The video is [here](https://drive.google.com/file/d/1JHdICNFH7UYucJbIXZIHT54buT_dbxei/view?usp=drive_link).
 
+## Update
+
+I got an extension on this assignment until April 4th 8pm due to these Cytoscape issues, however, due to unforseen issues with my thesis project, I will need to take the 2.5% extension penalty per day to submit the assignment later.
+
 ## Task Tracker
 
 | Day  | Time | Task | Status |
