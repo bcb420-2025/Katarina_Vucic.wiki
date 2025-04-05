@@ -1,7 +1,7 @@
 ---
 
 Name: Katarina Vucic \
-Date: March 24, 2025 - April 5, 2025
+Date: March 24, 2025 - April 5, 2025 \
 Estimated Time: 20 hours\
 Time Taken: 41 hours \
 Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25), 19:00 - 20:00 (27), 16:00 - 18:00 (28), 13:00 - 14:00 (30), 17:00 - 20:30 (30), 14:30 - 16:30 (31), 17:30 - 19:30 (31), 21:30 - 00:30 (31), 13:00 - 14:30 (1), 15:00 - 17:30 (3), 10:00 - 12:00 (5), 15:00 - 17:00 (3), 10:30 - 19:00 (5)
@@ -229,7 +229,7 @@ I got an extension on this assignment until April 4th 8pm due to these Cytoscape
 | | 16:00 - 17:00 | citations and bibliography | ✅  |
 | | 17:00 - 17:30 |fix figure titles and captions | ✅  |
 | | 17:30 - 18:00 | improve overall design from feedback | ✅  |
-| | 18:00 - 19:00 | quercus submission, run docker, add link to github wiki |  |
+| | 18:00 - 19:00 | quercus submission, run docker, add link to github wiki | ✅  |
 
 ## References
 
