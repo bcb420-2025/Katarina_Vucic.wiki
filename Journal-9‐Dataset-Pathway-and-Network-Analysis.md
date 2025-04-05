@@ -1,10 +1,10 @@
 ---
 
 Name: Katarina Vucic \
-Date: March 24, 2025 - March _, 2025
+Date: March 24, 2025 - April 5, 2025
 Estimated Time: 20 hours\
-Time Taken: 19.5 hours \
-Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25), 19:00 - 20:00 (27), 16:00 - 18:00 (28), 13:00 - 14:00 (30), 17:00 - 20:30 (30), 14:30 - 16:30 (31), 17:30 - 19:30 (31), 21:30 - 00:30 (31), 13:00 - 14:30 (1)
+Time Taken: 41 hours \
+Amount of Time Taken: 17:00 - 19:00 (24), 19:30 - 20:30 (25), 19:00 - 20:00 (27), 16:00 - 18:00 (28), 13:00 - 14:00 (30), 17:00 - 20:30 (30), 14:30 - 16:30 (31), 17:30 - 19:30 (31), 21:30 - 00:30 (31), 13:00 - 14:30 (1), 15:00 - 17:30 (3), 10:00 - 12:00 (5), 15:00 - 17:00 (3), 10:30 - 19:00 (5)
 
 ---
 
@@ -217,20 +217,19 @@ I got an extension on this assignment until April 4th 8pm due to these Cytoscape
 | | 17:30 - 19:30 | make a publication ready figure (3) | ✅  |
 | | 19:30 - 20:00 | collpase your network to a theme network (4) | ✅  |
 | | 21:30 - 00:30 | write up enrichment section | ✅  |
-| April 1 | 13:00 - 14:30 | create an enrichment map (1) | 📝  |
-| |  | summarize enrichment results (2) |  |
-| March _ | __:__ - __:__ | compare enrichment results to A2 (3) |  |
-| March _ | __:__ - __:__ | interpret with original paper and A2 results (1) |  |
-| March _ | __:__ - __:__ | look for evidence in publications (2) |  |
-| March _ | __:__ - __:__ | add additional interpretation (1/2/3) |  |
-| March _ | __:__ - __:__ | general formatting cleanup |  |
-| March _ | __:__ - __:__ | fix written content |  |
-| March _ | __:__ - __:__ | draw conclusions from paper |  |
-| March _ | __:__ - __:__ | fix tables from feedback |  |
-| March _ | __:__ - __:__ | citations and bibliography |  |
-| March _ | __:__ - __:__ | fix figure titles and captions |  |
-| March _ | __:__ - __:__ | improve overall design from feedback |  |
-| March _ | __:__ - __:__ | quercus submission, run docker, add link to github wiki |  |
+| April 1 | 13:00 - 14:30 | create an enrichment map (1) |   |
+| April 3 | 15:00 - 15:30 | create an enrichment map (1) | ✅  |
+| | 15:30 - 16:00 | summarize enrichment results (2) | ✅  |
+| | 16:30 - 17:00 | compare enrichment results to A2 (3) | ✅  |
+| April 5  | 10:00 - 10:30 | interpret with original paper and A2 results (1) | ✅  |
+| | 10:30 - 12:00 | look for evidence in publications (2) | ✅  |
+| | 12:00 - 13:30| draw conclusions from paper | ✅  |
+| | 14:00 - 14:30 | general formatting cleanup |  ✅ |
+| | 14:30 - 15:30 | fix written content | ✅  |
+| | 16:00 - 17:00 | citations and bibliography | ✅  |
+| | 17:00 - 17:30 |fix figure titles and captions | ✅  |
+| | 17:30 - 18:00 | improve overall design from feedback | ✅  |
+| | 18:00 - 19:00 | quercus submission, run docker, add link to github wiki |  |
 
 ## References
 
